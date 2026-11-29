@@ -1,9 +1,9 @@
 {
-  "report_date": "2026-11-28",
-  "updated_at": "2026-11-28 06:46 CET",
+  "report_date": "2026-11-29",
+  "updated_at": "2026-11-29 06:37 CET",
   "status": "degraded",
-  "active_total": 141,
-  "new_total": 0,
+  "active_total": 142,
+  "new_total": 1,
   "expired_total": 0,
   "completed_queries": 10,
   "expected_queries": 11,
@@ -11,17 +11,17 @@
     "quantitative analyst"
   ],
   "junior_total": 13,
-  "hybrid_remote_total": 70,
+  "hybrid_remote_total": 71,
   "role_families": {
     "data-engineering": 58,
-    "data-science-ml": 48,
+    "data-science-ml": 49,
     "analyst-bi": 32,
     "quant-risk": 3
   },
   "top_locations": [
     [
       "Pest county",
-      70
+      71
     ],
     [
       "Pest county, Budapest",
@@ -63,7 +63,7 @@
   "top_skills": [
     [
       "English",
-      130
+      131
     ],
     [
       "Python",
@@ -71,7 +71,7 @@
     ],
     [
       "SQL",
-      66
+      65
     ],
     [
       "Azure",
@@ -79,11 +79,11 @@
     ],
     [
       "AWS",
-      41
+      42
     ],
     [
       "Spark",
-      28
+      29
     ],
     [
       "Power BI",
@@ -91,7 +91,7 @@
     ],
     [
       "Machine learning",
-      24
+      25
     ],
     [
       "Docker",
@@ -110,7 +110,17 @@
       4
     ]
   ],
-  "new_jobs": [],
+  "new_jobs": [
+    {
+      "job_id": "3061412",
+      "title": "AWS Agentic AI Engineer | Hungary",
+      "company": "Deloitte Zrt.",
+      "url": "https://www.profession.hu/allas/aws-agentic-ai-engineer-hungary-deloitte-zrt-3061412",
+      "family": "data-science-ml",
+      "work_mode": "Hibrid",
+      "location": "Pest county"
+    }
+  ],
   "active_jobs": [
     {
       "job_id": "3040109",
@@ -121,16 +131,6 @@
       "work_mode": "Hibrid",
       "seniority": "3-5 years experience",
       "location": "Pest county, Győr"
-    },
-    {
-      "job_id": "3049850",
-      "title": "AI Engineer, R&D",
-      "company": "DruIT Szolgáltató Zrt.",
-      "url": "https://www.profession.hu/allas/ai-engineer-r-d-druit-szolgaltato-zrt-3049850",
-      "family": "data-science-ml",
-      "work_mode": "",
-      "seniority": "professional experience is not required",
-      "location": "Pest county"
     },
     {
       "job_id": "3050821",
@@ -163,10 +163,10 @@
       "location": "Csongrád-Csanád county, Szeged"
     },
     {
-      "job_id": "3037327",
+      "job_id": "3061412",
       "title": "AWS Agentic AI Engineer | Hungary",
       "company": "Deloitte Zrt.",
-      "url": "https://www.profession.hu/allas/aws-agentic-ai-engineer-hungary-deloitte-zrt-3037327",
+      "url": "https://www.profession.hu/allas/aws-agentic-ai-engineer-hungary-deloitte-zrt-3061412",
       "family": "data-science-ml",
       "work_mode": "Hibrid",
       "seniority": "professional experience is not required",
@@ -411,16 +411,6 @@
       "work_mode": "Hibrid",
       "seniority": "1-3 years experience",
       "location": "Pest county"
-    },
-    {
-      "job_id": "3036955",
-      "title": "Group Data Analyst",
-      "company": "MOL Nyrt.",
-      "url": "https://www.profession.hu/allas/group-data-analyst-mol-nyrt-budapest-3036955",
-      "family": "analyst-bi",
-      "work_mode": "",
-      "seniority": "3-5 years experience",
-      "location": "Pest county, Budapest"
     },
     {
       "job_id": "3050171",
@@ -791,6 +781,36 @@
       "work_mode": "",
       "seniority": "3-5 years experience",
       "location": "Hajdú-Bihar county"
+    },
+    {
+      "job_id": "3049850",
+      "title": "AI Engineer, R&D",
+      "company": "DruIT Szolgáltató Zrt.",
+      "url": "https://www.profession.hu/allas/ai-engineer-r-d-druit-szolgaltato-zrt-3049850",
+      "family": "data-science-ml",
+      "work_mode": "",
+      "seniority": "professional experience is not required",
+      "location": "Pest county"
+    },
+    {
+      "job_id": "3037327",
+      "title": "AWS Agentic AI Engineer | Hungary",
+      "company": "Deloitte Zrt.",
+      "url": "https://www.profession.hu/allas/aws-agentic-ai-engineer-hungary-deloitte-zrt-3037327",
+      "family": "data-science-ml",
+      "work_mode": "Hibrid",
+      "seniority": "professional experience is not required",
+      "location": "Pest county"
+    },
+    {
+      "job_id": "3036955",
+      "title": "Group Data Analyst",
+      "company": "MOL Nyrt.",
+      "url": "https://www.profession.hu/allas/group-data-analyst-mol-nyrt-budapest-3036955",
+      "family": "analyst-bi",
+      "work_mode": "",
+      "seniority": "3-5 years experience",
+      "location": "Pest county, Budapest"
     },
     {
       "job_id": "3038438",
@@ -1525,13 +1545,6 @@
   ],
   "history": [
     {
-      "completed_at": "2026-10-30T05:40:53.028022+00:00",
-      "status": "success",
-      "active_count": 66,
-      "new_count": 4,
-      "expired_count": 1
-    },
-    {
       "completed_at": "2026-10-31T05:46:39.307617+00:00",
       "status": "success",
       "active_count": 68,
@@ -1732,6 +1745,13 @@
       "status": "degraded",
       "active_count": 141,
       "new_count": 0,
+      "expired_count": 0
+    },
+    {
+      "completed_at": "2026-11-29T05:37:43.641274+00:00",
+      "status": "degraded",
+      "active_count": 142,
+      "new_count": 1,
       "expired_count": 0
     }
   ],
