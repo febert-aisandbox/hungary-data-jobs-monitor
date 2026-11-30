@@ -1,8 +1,8 @@
 {
-  "report_date": "2026-11-29",
-  "updated_at": "2026-11-29 06:37 CET",
+  "report_date": "2026-11-30",
+  "updated_at": "2026-11-30 06:43 CET",
   "status": "degraded",
-  "active_total": 142,
+  "active_total": 143,
   "new_total": 1,
   "expired_total": 0,
   "completed_queries": 10,
@@ -11,9 +11,9 @@
     "quantitative analyst"
   ],
   "junior_total": 13,
-  "hybrid_remote_total": 71,
+  "hybrid_remote_total": 72,
   "role_families": {
-    "data-engineering": 58,
+    "data-engineering": 59,
     "data-science-ml": 49,
     "analyst-bi": 32,
     "quant-risk": 3
@@ -21,7 +21,7 @@
   "top_locations": [
     [
       "Pest county",
-      71
+      72
     ],
     [
       "Pest county, Budapest",
@@ -37,7 +37,7 @@
     ],
     [
       "Pest county, Pécs",
-      6
+      7
     ],
     [
       "Csongrád-Csanád county, Szeged",
@@ -63,7 +63,7 @@
   "top_skills": [
     [
       "English",
-      131
+      132
     ],
     [
       "Python",
@@ -112,12 +112,12 @@
   ],
   "new_jobs": [
     {
-      "job_id": "3061412",
-      "title": "AWS Agentic AI Engineer | Hungary",
-      "company": "Deloitte Zrt.",
-      "url": "https://www.profession.hu/allas/aws-agentic-ai-engineer-hungary-deloitte-zrt-3061412",
-      "family": "data-science-ml",
-      "work_mode": "Hibrid",
+      "job_id": "3061433",
+      "title": "iREMS Data Engineer",
+      "company": "iREMS Hungary Kft.",
+      "url": "https://www.profession.hu/allas/irems-data-engineer-irems-hungary-kft-3061433",
+      "family": "data-engineering",
+      "work_mode": "Távmunka",
       "location": "Pest county"
     }
   ],
@@ -126,11 +126,11 @@
       "job_id": "3040109",
       "title": "AI Engineer (AWS) (all genders)",
       "company": "Adesso business consulting Kft.",
-      "url": "https://www.profession.hu/allas/ai-engineer-aws-all-genders-adesso-business-consulting-kft-gyor-3040109",
+      "url": "https://www.profession.hu/allas/ai-engineer-aws-all-genders-adesso-business-consulting-kft-pecs-3040109",
       "family": "data-science-ml",
       "work_mode": "Hibrid",
       "seniority": "3-5 years experience",
-      "location": "Pest county, Győr"
+      "location": "Pest county, Pécs"
     },
     {
       "job_id": "3050821",
@@ -333,16 +333,6 @@
       "location": "Pest county, Törökbálint"
     },
     {
-      "job_id": "3036946",
-      "title": "Data analyst (No Experience Required)",
-      "company": "Peroptyx",
-      "url": "https://www.profession.hu/allas/data-analyst-no-experience-required-peroptyx-3036946",
-      "family": "analyst-bi",
-      "work_mode": "Távmunka",
-      "seniority": "professional experience is not required",
-      "location": "Unspecified"
-    },
-    {
       "job_id": "3056423",
       "title": "Data engineer",
       "company": "Kontron Hungary Kft.",
@@ -441,16 +431,6 @@
       "work_mode": "Hibrid",
       "seniority": "junior",
       "location": "Pest county"
-    },
-    {
-      "job_id": "3058840",
-      "title": "Machine Learning Internship",
-      "company": "Mozaik Kiadó Kft.",
-      "url": "https://www.profession.hu/allas/machine-learning-internship-mozaik-kiado-kft-szeged-3058840",
-      "family": "data-science-ml",
-      "work_mode": "",
-      "seniority": "junior",
-      "location": "Csongrád-Csanád county, Szeged"
     },
     {
       "job_id": "3040657",
@@ -723,16 +703,6 @@
       "location": "Pest county"
     },
     {
-      "job_id": "3057806",
-      "title": "Senior Databricks Data Engineer",
-      "company": "Hiflylabs Zrt.",
-      "url": "https://www.profession.hu/allas/senior-databricks-data-engineer-hiflylabs-zrt-3057806",
-      "family": "data-engineering",
-      "work_mode": "",
-      "seniority": "senior",
-      "location": "Pest county"
-    },
-    {
       "job_id": "3045558",
       "title": "Senior Machine Learning Engineer",
       "company": "greeHill Europe Kft.",
@@ -763,10 +733,10 @@
       "location": "Pest county, Budapest"
     },
     {
-      "job_id": "3038067",
+      "job_id": "3061433",
       "title": "iREMS Data Engineer",
       "company": "iREMS Hungary Kft.",
-      "url": "https://www.profession.hu/allas/irems-data-engineer-irems-hungary-kft-3038067",
+      "url": "https://www.profession.hu/allas/irems-data-engineer-irems-hungary-kft-3061433",
       "family": "data-engineering",
       "work_mode": "Távmunka",
       "seniority": "1-3 years experience",
@@ -781,6 +751,46 @@
       "work_mode": "",
       "seniority": "3-5 years experience",
       "location": "Hajdú-Bihar county"
+    },
+    {
+      "job_id": "3036946",
+      "title": "Data analyst (No Experience Required)",
+      "company": "Peroptyx",
+      "url": "https://www.profession.hu/allas/data-analyst-no-experience-required-peroptyx-3036946",
+      "family": "analyst-bi",
+      "work_mode": "Távmunka",
+      "seniority": "professional experience is not required",
+      "location": "Unspecified"
+    },
+    {
+      "job_id": "3058840",
+      "title": "Machine Learning Internship",
+      "company": "Mozaik Kiadó Kft.",
+      "url": "https://www.profession.hu/allas/machine-learning-internship-mozaik-kiado-kft-szeged-3058840",
+      "family": "data-science-ml",
+      "work_mode": "",
+      "seniority": "junior",
+      "location": "Csongrád-Csanád county, Szeged"
+    },
+    {
+      "job_id": "3057806",
+      "title": "Senior Databricks Data Engineer",
+      "company": "Hiflylabs Zrt.",
+      "url": "https://www.profession.hu/allas/senior-databricks-data-engineer-hiflylabs-zrt-3057806",
+      "family": "data-engineering",
+      "work_mode": "",
+      "seniority": "senior",
+      "location": "Pest county"
+    },
+    {
+      "job_id": "3038067",
+      "title": "iREMS Data Engineer",
+      "company": "iREMS Hungary Kft.",
+      "url": "https://www.profession.hu/allas/irems-data-engineer-irems-hungary-kft-3038067",
+      "family": "data-engineering",
+      "work_mode": "Távmunka",
+      "seniority": "1-3 years experience",
+      "location": "Pest county"
     },
     {
       "job_id": "3049850",
@@ -1545,13 +1555,6 @@
   ],
   "history": [
     {
-      "completed_at": "2026-10-31T05:46:39.307617+00:00",
-      "status": "success",
-      "active_count": 68,
-      "new_count": 5,
-      "expired_count": 3
-    },
-    {
       "completed_at": "2026-11-01T07:42:21.628831+00:00",
       "status": "degraded",
       "active_count": 70,
@@ -1751,6 +1754,13 @@
       "completed_at": "2026-11-29T05:37:43.641274+00:00",
       "status": "degraded",
       "active_count": 142,
+      "new_count": 1,
+      "expired_count": 0
+    },
+    {
+      "completed_at": "2026-11-30T05:43:34.426493+00:00",
+      "status": "degraded",
+      "active_count": 143,
       "new_count": 1,
       "expired_count": 0
     }

@@ -1,11 +1,11 @@
-**Hungary data jobs — 2026-11-29**
+**Hungary data jobs — 2026-11-30**
 ⚠️ Partial coverage: **10/11 searches** completed; no expirations were recorded.
-Observed: **142** · New: **1** · No longer observed: **0**
-Junior/internship: **13** · Hybrid/remote: **71**
-Role mix: data\-engineering: 58, data\-science\-ml: 49, analyst\-bi: 32, quant\-risk: 3
+Observed: **143** · New: **1** · No longer observed: **0**
+Junior/internship: **13** · Hybrid/remote: **72**
+Role mix: data\-engineering: 59, data\-science\-ml: 49, analyst\-bi: 32, quant\-risk: 3
 
 **Noteworthy new listings**
-- [AWS Agentic AI Engineer \| Hungary](https://www.profession.hu/allas/aws-agentic-ai-engineer-hungary-deloitte-zrt-3061412) — Deloitte Zrt\. \(Pest county\)
+- [iREMS Data Engineer](https://www.profession.hu/allas/irems-data-engineer-irems-hungary-kft-3061433) — iREMS Hungary Kft\. \(Pest county\)
 
 [Full market dashboard](https://febert-aisandbox.github.io/hungary-data-jobs-monitor/)
 _Counts are advertisements, deduplicated by Profession.hu ID; they are not hires._
