@@ -1,8 +1,8 @@
 {
-  "report_date": "2026-11-30",
-  "updated_at": "2026-11-30 06:43 CET",
+  "report_date": "2026-12-01",
+  "updated_at": "2026-12-01 06:49 CET",
   "status": "degraded",
-  "active_total": 143,
+  "active_total": 144,
   "new_total": 1,
   "expired_total": 0,
   "completed_queries": 10,
@@ -15,7 +15,7 @@
   "role_families": {
     "data-engineering": 59,
     "data-science-ml": 49,
-    "analyst-bi": 32,
+    "analyst-bi": 33,
     "quant-risk": 3
   },
   "top_locations": [
@@ -44,15 +44,15 @@
       3
     ],
     [
+      "Külföld",
+      3
+    ],
+    [
       "Pest county, Budaörs",
       3
     ],
     [
       "Pest county, Üllő",
-      2
-    ],
-    [
-      "Külföld",
       2
     ],
     [
@@ -63,35 +63,35 @@
   "top_skills": [
     [
       "English",
-      132
+      133
     ],
     [
       "Python",
-      90
+      91
     ],
     [
       "SQL",
-      65
+      66
     ],
     [
       "Azure",
-      56
+      57
     ],
     [
       "AWS",
-      42
+      43
     ],
     [
       "Spark",
       29
     ],
     [
-      "Power BI",
+      "Machine learning",
       26
     ],
     [
-      "Machine learning",
-      25
+      "Power BI",
+      26
     ],
     [
       "Docker",
@@ -112,13 +112,13 @@
   ],
   "new_jobs": [
     {
-      "job_id": "3061433",
-      "title": "iREMS Data Engineer",
-      "company": "iREMS Hungary Kft.",
-      "url": "https://www.profession.hu/allas/irems-data-engineer-irems-hungary-kft-3061433",
-      "family": "data-engineering",
-      "work_mode": "Távmunka",
-      "location": "Pest county"
+      "job_id": "3062567",
+      "title": "Business Intelligence Analyst",
+      "company": "VAT Vakuumventile AG",
+      "url": "https://www.profession.hu/allas/business-intelligence-analyst-vat-vakuumventile-ag-3062567",
+      "family": "analyst-bi",
+      "work_mode": "",
+      "location": "Külföld"
     }
   ],
   "active_jobs": [
@@ -231,6 +231,16 @@
       "work_mode": "",
       "seniority": "professional experience is not required",
       "location": "Pest county"
+    },
+    {
+      "job_id": "3062567",
+      "title": "Business Intelligence Analyst",
+      "company": "VAT Vakuumventile AG",
+      "url": "https://www.profession.hu/allas/business-intelligence-analyst-vat-vakuumventile-ag-3062567",
+      "family": "analyst-bi",
+      "work_mode": "",
+      "seniority": "1-3 years experience",
+      "location": "Külföld"
     },
     {
       "job_id": "3050813",
@@ -473,16 +483,6 @@
       "location": "Pest county"
     },
     {
-      "job_id": "3039232",
-      "title": "Medior Data Scientist",
-      "company": "MOL Nyrt.",
-      "url": "https://www.profession.hu/allas/medior-data-scientist-mol-nyrt-budapest-3039232",
-      "family": "data-science-ml",
-      "work_mode": "",
-      "seniority": "senior",
-      "location": "Pest county, Budapest"
-    },
-    {
       "job_id": "3039927",
       "title": "Medior/Senior AI Engineer",
       "company": "SnapSoft Informatikai és Szolgáltató Kft.",
@@ -501,16 +501,6 @@
       "work_mode": "Hibrid",
       "seniority": "5-10 years experience",
       "location": "Pest county"
-    },
-    {
-      "job_id": "3039520",
-      "title": "Reference Data Management - Data Analyst",
-      "company": "Sanofi",
-      "url": "https://www.profession.hu/allas/reference-data-management-data-analyst-sanofi-budapest-3039520",
-      "family": "analyst-bi",
-      "work_mode": "",
-      "seniority": "3-5 years experience",
-      "location": "Pest county, Budapest"
     },
     {
       "job_id": "3048134",
@@ -751,6 +741,26 @@
       "work_mode": "",
       "seniority": "3-5 years experience",
       "location": "Hajdú-Bihar county"
+    },
+    {
+      "job_id": "3039232",
+      "title": "Medior Data Scientist",
+      "company": "MOL Nyrt.",
+      "url": "https://www.profession.hu/allas/medior-data-scientist-mol-nyrt-budapest-3039232",
+      "family": "data-science-ml",
+      "work_mode": "",
+      "seniority": "senior",
+      "location": "Pest county, Budapest"
+    },
+    {
+      "job_id": "3039520",
+      "title": "Reference Data Management - Data Analyst",
+      "company": "Sanofi",
+      "url": "https://www.profession.hu/allas/reference-data-management-data-analyst-sanofi-budapest-3039520",
+      "family": "analyst-bi",
+      "work_mode": "",
+      "seniority": "3-5 years experience",
+      "location": "Pest county, Budapest"
     },
     {
       "job_id": "3036946",
@@ -1555,13 +1565,6 @@
   ],
   "history": [
     {
-      "completed_at": "2026-11-01T07:42:21.628831+00:00",
-      "status": "degraded",
-      "active_count": 70,
-      "new_count": 2,
-      "expired_count": 0
-    },
-    {
       "completed_at": "2026-11-02T05:48:17.877690+00:00",
       "status": "success",
       "active_count": 70,
@@ -1761,6 +1764,13 @@
       "completed_at": "2026-11-30T05:43:34.426493+00:00",
       "status": "degraded",
       "active_count": 143,
+      "new_count": 1,
+      "expired_count": 0
+    },
+    {
+      "completed_at": "2026-12-01T05:49:37.969788+00:00",
+      "status": "degraded",
+      "active_count": 144,
       "new_count": 1,
       "expired_count": 0
     }
