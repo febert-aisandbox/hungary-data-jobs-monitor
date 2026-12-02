@@ -1,11 +1,11 @@
-**Hungary data jobs — 2026-12-01**
-⚠️ Partial coverage: **10/11 searches** completed; no expirations were recorded.
-Observed: **144** · New: **1** · No longer observed: **0**
-Junior/internship: **13** · Hybrid/remote: **72**
-Role mix: data\-engineering: 59, data\-science\-ml: 49, analyst\-bi: 33, quant\-risk: 3
+**Hungary data jobs — 2026-12-02**
+Observed: **141** · New: **2** · No longer observed: **5**
+Junior/internship: **13** · Hybrid/remote: **69**
+Role mix: data\-engineering: 56, data\-science\-ml: 50, analyst\-bi: 32, quant\-risk: 3
 
 **Noteworthy new listings**
-- [Business Intelligence Analyst](https://www.profession.hu/allas/business-intelligence-analyst-vat-vakuumventile-ag-3062567) — VAT Vakuumventile AG \(Külföld\)
+- [Medior/Senior AI Engineer](https://www.profession.hu/allas/medior-senior-ai-engineer-snapsoft-informatikai-es-szolgaltato-kft-3063443) — SnapSoft Informatikai és Szolgáltató Kft\. \(Pest county\)
+- [Senior AI & ML Engineer \- AML Search Quality](https://www.profession.hu/allas/senior-ai-ml-engineer-aml-search-quality-seon-technologies-kft-3063460) — SEON Technologies Kft\. \(Pest county\)
 
 [Full market dashboard](https://febert-aisandbox.github.io/hungary-data-jobs-monitor/)
 _Counts are advertisements, deduplicated by Profession.hu ID; they are not hires._
