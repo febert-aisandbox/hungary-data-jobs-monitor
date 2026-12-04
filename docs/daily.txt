@@ -1,13 +1,16 @@
-**Hungary data jobs — 2026-12-03**
-Observed: **63** · New: **4** · No longer observed: **82**
-Junior/internship: **5** · Hybrid/remote: **36**
-Role mix: data\-engineering: 32, data\-science\-ml: 17, analyst\-bi: 14
+**Hungary data jobs — 2026-12-04**
+Observed: **68** · New: **7** · No longer observed: **2**
+Junior/internship: **7** · Hybrid/remote: **39**
+Role mix: data\-engineering: 37, data\-science\-ml: 17, analyst\-bi: 14
 
 **Noteworthy new listings**
-- [AI Engineer \(AWS\)](https://www.profession.hu/allas/ai-engineer-aws-adesso-business-consulting-kft-3064357) — Adesso business consulting Kft\. \(Pest county\)
-- [Data analyst](https://www.profession.hu/allas/data-analyst-adecco-kft-budapest-3063884) — Adecco Kft\. \(Pest county, Budapest\)
-- [Senior AI Engineer \(f/m/d\)](https://www.profession.hu/allas/senior-ai-engineer-f-m-d-siemens-energy-kft-3064440) — Siemens Energy Kft\. \(Pest county\)
-- [Supply Planning Data Analyst](https://www.profession.hu/allas/supply-planning-data-analyst-nufarm-hungaria-kft-3063962) — Nufarm Hungária Kft\. \(Unspecified\)
+- [AI Engineer \(m/f/d\)](https://www.profession.hu/allas/ai-engineer-m-f-d-deutsche-telekom-tsi-hungary-kft-debrecen-3065278) — Deutsche Telekom TSI Hungary Kft\. \(Pest county, Debrecen\)
+- [Azure Data Engineer](https://www.profession.hu/allas/azure-data-engineer-autowallis-nyrt-3064823) — AutoWallis Nyrt \(Pest county\)
+- [Data Engineer](https://www.profession.hu/allas/data-engineer-arriva-hungary-zrt-budapest-3064610) — Arriva Hungary Zrt\. \(Pest county, Budapest\)
+- [Junior AI Engineer](https://www.profession.hu/allas/junior-ai-engineer-graphisoft-se-3065103) — Graphisoft SE \(Pest county\)
+- [Master Data Engineer \(m/f/d\)](https://www.profession.hu/allas/master-data-engineer-m-f-d-cws-international-kereskedelmi-es-szolgaltato-kft-3065035) — CWS International Kereskedelmi és Szolgáltató Kft\. \(Országos\)
+- [Microsoft Fabric Data Engineer](https://www.profession.hu/allas/microsoft-fabric-data-engineer-accenture-korlatolt-felelossegu-tarsasag-3065029) — Accenture Korlátolt Felelősségű Társaság \(Pest county\)
+- [Senior Data and Analytics Engineer](https://www.profession.hu/allas/senior-data-and-analytics-engineer-gitmax-it-services-zrt-3065069) — GITMAX IT Services Zrt\. \(Pest county\)
 
 [Full market dashboard](https://febert-aisandbox.github.io/hungary-data-jobs-monitor/)
 _Counts are advertisements, deduplicated by Profession.hu ID; they are not hires._
