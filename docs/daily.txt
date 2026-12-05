@@ -1,16 +1,10 @@
-**Hungary data jobs — 2026-12-04**
-Observed: **68** · New: **7** · No longer observed: **2**
-Junior/internship: **7** · Hybrid/remote: **39**
-Role mix: data\-engineering: 37, data\-science\-ml: 17, analyst\-bi: 14
+**Hungary data jobs — 2026-12-05**
+Observed: **65** · New: **1** · No longer observed: **4**
+Junior/internship: **7** · Hybrid/remote: **37**
+Role mix: data\-engineering: 36, data\-science\-ml: 17, analyst\-bi: 12
 
 **Noteworthy new listings**
-- [AI Engineer \(m/f/d\)](https://www.profession.hu/allas/ai-engineer-m-f-d-deutsche-telekom-tsi-hungary-kft-debrecen-3065278) — Deutsche Telekom TSI Hungary Kft\. \(Pest county, Debrecen\)
-- [Azure Data Engineer](https://www.profession.hu/allas/azure-data-engineer-autowallis-nyrt-3064823) — AutoWallis Nyrt \(Pest county\)
-- [Data Engineer](https://www.profession.hu/allas/data-engineer-arriva-hungary-zrt-budapest-3064610) — Arriva Hungary Zrt\. \(Pest county, Budapest\)
-- [Junior AI Engineer](https://www.profession.hu/allas/junior-ai-engineer-graphisoft-se-3065103) — Graphisoft SE \(Pest county\)
-- [Master Data Engineer \(m/f/d\)](https://www.profession.hu/allas/master-data-engineer-m-f-d-cws-international-kereskedelmi-es-szolgaltato-kft-3065035) — CWS International Kereskedelmi és Szolgáltató Kft\. \(Országos\)
-- [Microsoft Fabric Data Engineer](https://www.profession.hu/allas/microsoft-fabric-data-engineer-accenture-korlatolt-felelossegu-tarsasag-3065029) — Accenture Korlátolt Felelősségű Társaság \(Pest county\)
-- [Senior Data and Analytics Engineer](https://www.profession.hu/allas/senior-data-and-analytics-engineer-gitmax-it-services-zrt-3065069) — GITMAX IT Services Zrt\. \(Pest county\)
+- [Development Engineer \- Machine Learning](https://www.profession.hu/allas/development-engineer-machine-learning-vat-vakuumventile-ag-3066024) — VAT Vakuumventile AG \(Külföld\)
 
 [Full market dashboard](https://febert-aisandbox.github.io/hungary-data-jobs-monitor/)
 _Counts are advertisements, deduplicated by Profession.hu ID; they are not hires._

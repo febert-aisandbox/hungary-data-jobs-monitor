@@ -1,39 +1,43 @@
 {
-  "report_date": "2026-12-04",
-  "updated_at": "2026-12-04 06:38 CET",
+  "report_date": "2026-12-05",
+  "updated_at": "2026-12-05 06:44 CET",
   "status": "success",
-  "active_total": 68,
-  "new_total": 7,
-  "expired_total": 2,
+  "active_total": 65,
+  "new_total": 1,
+  "expired_total": 4,
   "completed_queries": 11,
   "expected_queries": 11,
   "failed_searches": [],
   "junior_total": 7,
-  "hybrid_remote_total": 39,
+  "hybrid_remote_total": 37,
   "role_families": {
-    "data-engineering": 37,
+    "data-engineering": 36,
     "data-science-ml": 17,
-    "analyst-bi": 14
+    "analyst-bi": 12
   },
   "top_locations": [
     [
       "Pest county",
-      41
-    ],
-    [
-      "Pest county, Budapest",
-      7
+      39
     ],
     [
       "Pest county, Debrecen",
       6
     ],
     [
+      "Pest county, Budapest",
+      6
+    ],
+    [
       "Pest county, Törökbálint",
-      4
+      3
     ],
     [
       "Pest county, Üllő",
+      2
+    ],
+    [
+      "Külföld",
       2
     ],
     [
@@ -42,10 +46,6 @@
     ],
     [
       "Borsod-Abaúj-Zemplén county, Miskolc",
-      1
-    ],
-    [
-      "Külföld",
       1
     ],
     [
@@ -60,31 +60,31 @@
   "top_skills": [
     [
       "English",
-      63
+      59
     ],
     [
       "Python",
-      45
-    ],
-    [
-      "SQL",
       41
     ],
     [
+      "SQL",
+      37
+    ],
+    [
       "Azure",
-      28
+      26
     ],
     [
       "AWS",
-      23
+      21
     ],
     [
       "Power BI",
-      15
+      13
     ],
     [
       "Spark",
-      13
+      12
     ],
     [
       "Machine learning",
@@ -96,7 +96,7 @@
     ],
     [
       "Tableau",
-      3
+      2
     ],
     [
       "GCP",
@@ -109,67 +109,13 @@
   ],
   "new_jobs": [
     {
-      "job_id": "3065278",
-      "title": "AI Engineer (m/f/d)",
-      "company": "Deutsche Telekom TSI Hungary Kft.",
-      "url": "https://www.profession.hu/allas/ai-engineer-m-f-d-deutsche-telekom-tsi-hungary-kft-debrecen-3065278",
+      "job_id": "3066024",
+      "title": "Development Engineer - Machine Learning",
+      "company": "VAT Vakuumventile AG",
+      "url": "https://www.profession.hu/allas/development-engineer-machine-learning-vat-vakuumventile-ag-3066024",
       "family": "data-science-ml",
       "work_mode": "",
-      "location": "Pest county, Debrecen"
-    },
-    {
-      "job_id": "3064823",
-      "title": "Azure Data Engineer",
-      "company": "AutoWallis Nyrt",
-      "url": "https://www.profession.hu/allas/azure-data-engineer-autowallis-nyrt-3064823",
-      "family": "data-engineering",
-      "work_mode": "Hibrid",
-      "location": "Pest county"
-    },
-    {
-      "job_id": "3064610",
-      "title": "Data Engineer",
-      "company": "Arriva Hungary Zrt.",
-      "url": "https://www.profession.hu/allas/data-engineer-arriva-hungary-zrt-budapest-3064610",
-      "family": "data-engineering",
-      "work_mode": "",
-      "location": "Pest county, Budapest"
-    },
-    {
-      "job_id": "3065103",
-      "title": "Junior AI Engineer",
-      "company": "Graphisoft SE",
-      "url": "https://www.profession.hu/allas/junior-ai-engineer-graphisoft-se-3065103",
-      "family": "data-science-ml",
-      "work_mode": "Hibrid",
-      "location": "Pest county"
-    },
-    {
-      "job_id": "3065035",
-      "title": "Master Data Engineer (m/f/d)",
-      "company": "CWS International Kereskedelmi és Szolgáltató Kft.",
-      "url": "https://www.profession.hu/allas/master-data-engineer-m-f-d-cws-international-kereskedelmi-es-szolgaltato-kft-3065035",
-      "family": "data-engineering",
-      "work_mode": "Hibrid",
-      "location": "Országos"
-    },
-    {
-      "job_id": "3065029",
-      "title": "Microsoft Fabric Data Engineer",
-      "company": "Accenture Korlátolt Felelősségű Társaság",
-      "url": "https://www.profession.hu/allas/microsoft-fabric-data-engineer-accenture-korlatolt-felelossegu-tarsasag-3065029",
-      "family": "data-engineering",
-      "work_mode": "Hibrid",
-      "location": "Pest county"
-    },
-    {
-      "job_id": "3065069",
-      "title": "Senior Data and Analytics Engineer",
-      "company": "GITMAX IT Services Zrt.",
-      "url": "https://www.profession.hu/allas/senior-data-and-analytics-engineer-gitmax-it-services-zrt-3065069",
-      "family": "data-engineering",
-      "work_mode": "",
-      "location": "Pest county"
+      "location": "Külföld"
     }
   ],
   "active_jobs": [
@@ -422,6 +368,16 @@
       "work_mode": "Hibrid",
       "seniority": "3-5 years experience",
       "location": "Pest county"
+    },
+    {
+      "job_id": "3066024",
+      "title": "Development Engineer - Machine Learning",
+      "company": "VAT Vakuumventile AG",
+      "url": "https://www.profession.hu/allas/development-engineer-machine-learning-vat-vakuumventile-ag-3066024",
+      "family": "data-science-ml",
+      "work_mode": "",
+      "seniority": "1-3 years experience",
+      "location": "Külföld"
     },
     {
       "job_id": "3052576",
@@ -812,56 +768,9 @@
       "work_mode": "Távmunka",
       "seniority": "1-3 years experience",
       "location": "Pest county"
-    },
-    {
-      "job_id": "3050860",
-      "title": "Business Intelligence (BI) Analyst",
-      "company": "Cushman & Wakefield Kft.",
-      "url": "https://www.profession.hu/allas/business-intelligence-bi-analyst-cushman-wakefield-kft-3050860",
-      "family": "analyst-bi",
-      "work_mode": "",
-      "seniority": "professional experience is not required",
-      "location": "Pest county"
-    },
-    {
-      "job_id": "3045775",
-      "title": "Data Scientist Expert",
-      "company": "Yettel Hungary Ltd.",
-      "url": "https://www.profession.hu/allas/data-scientist-expert-yettel-hungary-ltd-torokbalint-3045775",
-      "family": "data-science-ml",
-      "work_mode": "Hibrid",
-      "seniority": "1-3 years experience",
-      "location": "Pest county, Törökbálint"
-    },
-    {
-      "job_id": "3040657",
-      "title": "Marketing adatelemző",
-      "company": "Visit Hungary Nonprofit Zrt.",
-      "url": "https://www.profession.hu/allas/marketing-adatelemzo-visit-hungary-nonprofit-zrt-budapest-3040657",
-      "family": "analyst-bi",
-      "work_mode": "",
-      "seniority": "3-5 years experience",
-      "location": "Pest county, Budapest"
-    },
-    {
-      "job_id": "3040177",
-      "title": "Microsoft Fabric Data Engineer",
-      "company": "Accenture Korlátolt Felelősségű Társaság",
-      "url": "https://www.profession.hu/allas/microsoft-fabric-data-engineer-accenture-korlatolt-felelossegu-tarsasag-3040177",
-      "family": "data-engineering",
-      "work_mode": "Hibrid",
-      "seniority": "5-10 years experience",
-      "location": "Pest county"
     }
   ],
   "history": [
-    {
-      "completed_at": "2026-11-05T05:35:59.052436+00:00",
-      "status": "degraded",
-      "active_count": 78,
-      "new_count": 4,
-      "expired_count": 0
-    },
     {
       "completed_at": "2026-11-06T05:41:36.566697+00:00",
       "status": "degraded",
@@ -1064,6 +973,13 @@
       "active_count": 68,
       "new_count": 7,
       "expired_count": 2
+    },
+    {
+      "completed_at": "2026-12-05T05:44:36.142368+00:00",
+      "status": "success",
+      "active_count": 65,
+      "new_count": 1,
+      "expired_count": 4
     }
   ],
   "site_url": "https://febert-aisandbox.github.io/hungary-data-jobs-monitor/",
