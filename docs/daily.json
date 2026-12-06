@@ -1,24 +1,24 @@
 {
-  "report_date": "2026-12-05",
-  "updated_at": "2026-12-05 06:44 CET",
+  "report_date": "2026-12-06",
+  "updated_at": "2026-12-06 06:50 CET",
   "status": "success",
-  "active_total": 65,
-  "new_total": 1,
-  "expired_total": 4,
+  "active_total": 67,
+  "new_total": 2,
+  "expired_total": 0,
   "completed_queries": 11,
   "expected_queries": 11,
   "failed_searches": [],
   "junior_total": 7,
-  "hybrid_remote_total": 37,
+  "hybrid_remote_total": 38,
   "role_families": {
     "data-engineering": 36,
     "data-science-ml": 17,
-    "analyst-bi": 12
+    "analyst-bi": 14
   },
   "top_locations": [
     [
       "Pest county",
-      39
+      41
     ],
     [
       "Pest county, Debrecen",
@@ -60,7 +60,7 @@
   "top_skills": [
     [
       "English",
-      59
+      61
     ],
     [
       "Python",
@@ -68,7 +68,7 @@
     ],
     [
       "SQL",
-      37
+      39
     ],
     [
       "Azure",
@@ -80,7 +80,7 @@
     ],
     [
       "Power BI",
-      13
+      14
     ],
     [
       "Spark",
@@ -109,13 +109,22 @@
   ],
   "new_jobs": [
     {
-      "job_id": "3066024",
-      "title": "Development Engineer - Machine Learning",
-      "company": "VAT Vakuumventile AG",
-      "url": "https://www.profession.hu/allas/development-engineer-machine-learning-vat-vakuumventile-ag-3066024",
-      "family": "data-science-ml",
+      "job_id": "3066234",
+      "title": "Business Intelligence Analyst – WFM Reporting",
+      "company": "Thermo Services (Hungary) Kft.",
+      "url": "https://www.profession.hu/allas/business-intelligence-analyst-wfm-reporting-thermo-services-hungary-kft-3066234",
+      "family": "analyst-bi",
+      "work_mode": "Hibrid",
+      "location": "Pest county"
+    },
+    {
+      "job_id": "3066231",
+      "title": "Material Master Data Analyst II",
+      "company": "Thermo Services (Hungary) Kft.",
+      "url": "https://www.profession.hu/allas/material-master-data-analyst-ii-thermo-services-hungary-kft-3066231",
+      "family": "analyst-bi",
       "work_mode": "",
-      "location": "Külföld"
+      "location": "Pest county"
     }
   ],
   "active_jobs": [
@@ -230,6 +239,16 @@
       "location": "Külföld"
     },
     {
+      "job_id": "3066234",
+      "title": "Business Intelligence Analyst – WFM Reporting",
+      "company": "Thermo Services (Hungary) Kft.",
+      "url": "https://www.profession.hu/allas/business-intelligence-analyst-wfm-reporting-thermo-services-hungary-kft-3066234",
+      "family": "analyst-bi",
+      "work_mode": "Hibrid",
+      "seniority": "1-3 years experience",
+      "location": "Pest county"
+    },
+    {
       "job_id": "3050813",
       "title": "Data Analyst",
       "company": "McKinsey Magyarországi Fióktelepe",
@@ -237,26 +256,6 @@
       "family": "analyst-bi",
       "work_mode": "",
       "seniority": "junior",
-      "location": "Pest county"
-    },
-    {
-      "job_id": "3043724",
-      "title": "Data Engineer",
-      "company": "Magyar Telekom Nyrt.",
-      "url": "https://www.profession.hu/allas/data-engineer-magyar-telekom-nyrt-budapest-3043724",
-      "family": "data-engineering",
-      "work_mode": "Hibrid",
-      "seniority": "3-5 years experience",
-      "location": "Pest county, Budapest"
-    },
-    {
-      "job_id": "3052521",
-      "title": "Data Engineer",
-      "company": "Deutsche Telekom TSI Hungary Kft.",
-      "url": "https://www.profession.hu/allas/data-engineer-deutsche-telekom-tsi-hungary-kft-3052521",
-      "family": "data-engineering",
-      "work_mode": "Hibrid",
-      "seniority": "3-5 years experience",
       "location": "Pest county"
     },
     {
@@ -460,10 +459,10 @@
       "location": "Országos"
     },
     {
-      "job_id": "3042896",
+      "job_id": "3066231",
       "title": "Material Master Data Analyst II",
       "company": "Thermo Services (Hungary) Kft.",
-      "url": "https://www.profession.hu/allas/material-master-data-analyst-ii-thermo-services-hungary-kft-3042896",
+      "url": "https://www.profession.hu/allas/material-master-data-analyst-ii-thermo-services-hungary-kft-3066231",
       "family": "analyst-bi",
       "work_mode": "",
       "seniority": "1-3 years experience",
@@ -487,16 +486,6 @@
       "family": "data-engineering",
       "work_mode": "Hibrid",
       "seniority": "1-3 years experience",
-      "location": "Pest county"
-    },
-    {
-      "job_id": "3063443",
-      "title": "Medior/Senior AI Engineer",
-      "company": "SnapSoft Informatikai és Szolgáltató Kft.",
-      "url": "https://www.profession.hu/allas/medior-senior-ai-engineer-snapsoft-informatikai-es-szolgaltato-kft-3063443",
-      "family": "data-science-ml",
-      "work_mode": "",
-      "seniority": "senior",
       "location": "Pest county"
     },
     {
@@ -768,16 +757,49 @@
       "work_mode": "Távmunka",
       "seniority": "1-3 years experience",
       "location": "Pest county"
+    },
+    {
+      "job_id": "3043724",
+      "title": "Data Engineer",
+      "company": "Magyar Telekom Nyrt.",
+      "url": "https://www.profession.hu/allas/data-engineer-magyar-telekom-nyrt-budapest-3043724",
+      "family": "data-engineering",
+      "work_mode": "Hibrid",
+      "seniority": "3-5 years experience",
+      "location": "Pest county, Budapest"
+    },
+    {
+      "job_id": "3052521",
+      "title": "Data Engineer",
+      "company": "Deutsche Telekom TSI Hungary Kft.",
+      "url": "https://www.profession.hu/allas/data-engineer-deutsche-telekom-tsi-hungary-kft-3052521",
+      "family": "data-engineering",
+      "work_mode": "Hibrid",
+      "seniority": "3-5 years experience",
+      "location": "Pest county"
+    },
+    {
+      "job_id": "3042896",
+      "title": "Material Master Data Analyst II",
+      "company": "Thermo Services (Hungary) Kft.",
+      "url": "https://www.profession.hu/allas/material-master-data-analyst-ii-thermo-services-hungary-kft-3042896",
+      "family": "analyst-bi",
+      "work_mode": "",
+      "seniority": "1-3 years experience",
+      "location": "Pest county"
+    },
+    {
+      "job_id": "3063443",
+      "title": "Medior/Senior AI Engineer",
+      "company": "SnapSoft Informatikai és Szolgáltató Kft.",
+      "url": "https://www.profession.hu/allas/medior-senior-ai-engineer-snapsoft-informatikai-es-szolgaltato-kft-3063443",
+      "family": "data-science-ml",
+      "work_mode": "",
+      "seniority": "senior",
+      "location": "Pest county"
     }
   ],
   "history": [
-    {
-      "completed_at": "2026-11-06T05:41:36.566697+00:00",
-      "status": "degraded",
-      "active_count": 78,
-      "new_count": 0,
-      "expired_count": 0
-    },
     {
       "completed_at": "2026-11-07T05:47:29.158761+00:00",
       "status": "degraded",
@@ -980,6 +1002,13 @@
       "active_count": 65,
       "new_count": 1,
       "expired_count": 4
+    },
+    {
+      "completed_at": "2026-12-06T05:50:31.492960+00:00",
+      "status": "success",
+      "active_count": 67,
+      "new_count": 2,
+      "expired_count": 0
     }
   ],
   "site_url": "https://febert-aisandbox.github.io/hungary-data-jobs-monitor/",
