@@ -1,11 +1,10 @@
-**Hungary data jobs — 2026-12-06**
-Observed: **67** · New: **2** · No longer observed: **0**
-Junior/internship: **7** · Hybrid/remote: **38**
-Role mix: data\-engineering: 36, data\-science\-ml: 17, analyst\-bi: 14
+**Hungary data jobs — 2026-12-07**
+Observed: **65** · New: **1** · No longer observed: **3**
+Junior/internship: **7** · Hybrid/remote: **37**
+Role mix: data\-engineering: 35, data\-science\-ml: 17, analyst\-bi: 13
 
 **Noteworthy new listings**
-- [Business Intelligence Analyst – WFM Reporting](https://www.profession.hu/allas/business-intelligence-analyst-wfm-reporting-thermo-services-hungary-kft-3066234) — Thermo Services \(Hungary\) Kft\. \(Pest county\)
-- [Material Master Data Analyst II](https://www.profession.hu/allas/material-master-data-analyst-ii-thermo-services-hungary-kft-3066231) — Thermo Services \(Hungary\) Kft\. \(Pest county\)
+- [Geospatial Data Engineer](https://www.profession.hu/allas/geospatial-data-engineer-accenture-korlatolt-felelossegu-tarsasag-3066276) — Accenture Korlátolt Felelősségű Társaság \(Pest county\)
 
 [Full market dashboard](https://febert-aisandbox.github.io/hungary-data-jobs-monitor/)
 _Counts are advertisements, deduplicated by Profession.hu ID; they are not hires._
