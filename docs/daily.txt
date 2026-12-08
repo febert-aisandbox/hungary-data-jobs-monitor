@@ -1,10 +1,12 @@
-**Hungary data jobs — 2026-12-07**
-Observed: **65** · New: **1** · No longer observed: **3**
-Junior/internship: **7** · Hybrid/remote: **37**
-Role mix: data\-engineering: 35, data\-science\-ml: 17, analyst\-bi: 13
+**Hungary data jobs — 2026-12-08**
+Observed: **66** · New: **3** · No longer observed: **2**
+Junior/internship: **7** · Hybrid/remote: **36**
+Role mix: data\-engineering: 36, data\-science\-ml: 18, analyst\-bi: 12
 
 **Noteworthy new listings**
-- [Geospatial Data Engineer](https://www.profession.hu/allas/geospatial-data-engineer-accenture-korlatolt-felelossegu-tarsasag-3066276) — Accenture Korlátolt Felelősségű Társaság \(Pest county\)
+- [Data Engineer \(m/f/d\)](https://www.profession.hu/allas/data-engineer-m-f-d-deutsche-telekom-tsi-hungary-kft-debrecen-3067386) — Deutsche Telekom TSI Hungary Kft\. \(Pest county, Debrecen\)
+- [Development Engineer \- Machine Learning](https://www.profession.hu/allas/development-engineer-machine-learning-vat-vakuumventile-ag-3067466) — VAT Vakuumventile AG \(Külföld\)
+- [Senior/Medior  Data Engineer](https://www.profession.hu/allas/senior-medior-data-engineer-job-szemelyzeti-tanacsado-kft-3066851) — Job Személyzeti Tanácsadó Kft\. \(Pest county\)
 
 [Full market dashboard](https://febert-aisandbox.github.io/hungary-data-jobs-monitor/)
 _Counts are advertisements, deduplicated by Profession.hu ID; they are not hires._
