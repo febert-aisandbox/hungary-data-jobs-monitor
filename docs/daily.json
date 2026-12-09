@@ -1,28 +1,28 @@
 {
-  "report_date": "2026-12-08",
-  "updated_at": "2026-12-08 06:47 CET",
+  "report_date": "2026-12-09",
+  "updated_at": "2026-12-09 06:38 CET",
   "status": "success",
-  "active_total": 66,
-  "new_total": 3,
-  "expired_total": 2,
+  "active_total": 65,
+  "new_total": 5,
+  "expired_total": 6,
   "completed_queries": 11,
   "expected_queries": 11,
   "failed_searches": [],
-  "junior_total": 7,
+  "junior_total": 8,
   "hybrid_remote_total": 36,
   "role_families": {
-    "data-engineering": 36,
-    "data-science-ml": 18,
+    "data-engineering": 37,
+    "data-science-ml": 16,
     "analyst-bi": 12
   },
   "top_locations": [
     [
       "Pest county",
-      40
+      39
     ],
     [
       "Pest county, Debrecen",
-      7
+      6
     ],
     [
       "Pest county, Budapest",
@@ -41,6 +41,10 @@
       2
     ],
     [
+      "Pest county, Győr",
+      1
+    ],
+    [
       "Pest county, Dunaharaszti",
       1
     ],
@@ -51,24 +55,20 @@
     [
       "Heves county",
       1
-    ],
-    [
-      "Pest county, Budaörs",
-      1
     ]
   ],
   "top_skills": [
     [
       "English",
-      58
+      57
     ],
     [
       "Python",
-      41
+      39
     ],
     [
       "SQL",
-      37
+      35
     ],
     [
       "Azure",
@@ -76,23 +76,23 @@
     ],
     [
       "AWS",
-      22
+      20
     ],
     [
       "Power BI",
       14
     ],
     [
+      "Spark",
+      11
+    ],
+    [
       "Machine learning",
       9
     ],
     [
-      "Spark",
-      9
-    ],
-    [
       "Docker",
-      8
+      9
     ],
     [
       "Tableau",
@@ -109,29 +109,47 @@
   ],
   "new_jobs": [
     {
-      "job_id": "3067386",
-      "title": "Data Engineer (m/f/d)",
-      "company": "Deutsche Telekom TSI Hungary Kft.",
-      "url": "https://www.profession.hu/allas/data-engineer-m-f-d-deutsche-telekom-tsi-hungary-kft-debrecen-3067386",
-      "family": "data-engineering",
-      "work_mode": "",
-      "location": "Pest county, Debrecen"
+      "job_id": "3067811",
+      "title": "Data Analytics Intern - diákmunka",
+      "company": "Mind-Diák Szövetkezet",
+      "url": "https://www.profession.hu/allas/data-analytics-intern-diakmunka-mind-diak-szovetkezet-3067811",
+      "family": "analyst-bi",
+      "work_mode": "Hibrid",
+      "location": "Pest county"
     },
     {
-      "job_id": "3067466",
+      "job_id": "3068247",
+      "title": "Developer Data Engineer",
+      "company": "Magyar Telekom Nyrt.",
+      "url": "https://www.profession.hu/allas/developer-data-engineer-magyar-telekom-nyrt-3068247",
+      "family": "data-engineering",
+      "work_mode": "Hibrid",
+      "location": "Pest county"
+    },
+    {
+      "job_id": "3068286",
       "title": "Development Engineer - Machine Learning",
       "company": "VAT Vakuumventile AG",
-      "url": "https://www.profession.hu/allas/development-engineer-machine-learning-vat-vakuumventile-ag-3067466",
+      "url": "https://www.profession.hu/allas/development-engineer-machine-learning-vat-vakuumventile-ag-3068286",
       "family": "data-science-ml",
       "work_mode": "",
       "location": "Külföld"
     },
     {
-      "job_id": "3066851",
-      "title": "Senior/Medior  Data Engineer",
-      "company": "Job Személyzeti Tanácsadó Kft.",
-      "url": "https://www.profession.hu/allas/senior-medior-data-engineer-job-szemelyzeti-tanacsado-kft-3066851",
+      "job_id": "3068231",
+      "title": "Senior Data Engineer",
+      "company": "Lufthansa Systems Hungária Kft.",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-lufthansa-systems-hungaria-kft-3068231",
       "family": "data-engineering",
+      "work_mode": "Hibrid",
+      "location": "Pest county"
+    },
+    {
+      "job_id": "3068222",
+      "title": "Senior Machine Learning Engineer",
+      "company": "greeHill Europe Kft.",
+      "url": "https://www.profession.hu/allas/senior-machine-learning-engineer-greehill-europe-kft-3068222",
+      "family": "data-science-ml",
       "work_mode": "",
       "location": "Pest county"
     }
@@ -141,11 +159,11 @@
       "job_id": "3064357",
       "title": "AI Engineer (AWS)",
       "company": "Adesso business consulting Kft.",
-      "url": "https://www.profession.hu/allas/ai-engineer-aws-adesso-business-consulting-kft-debrecen-3064357",
+      "url": "https://www.profession.hu/allas/ai-engineer-aws-adesso-business-consulting-kft-gyor-3064357",
       "family": "data-science-ml",
       "work_mode": "Hibrid",
       "seniority": "3-5 years experience",
-      "location": "Pest county, Debrecen"
+      "location": "Pest county, Győr"
     },
     {
       "job_id": "3065278",
@@ -244,6 +262,16 @@
       "url": "https://www.profession.hu/allas/data-analyst-mckinsey-magyarorszagi-fioktelepe-3050813",
       "family": "analyst-bi",
       "work_mode": "",
+      "seniority": "junior",
+      "location": "Pest county"
+    },
+    {
+      "job_id": "3067811",
+      "title": "Data Analytics Intern - diákmunka",
+      "company": "Mind-Diák Szövetkezet",
+      "url": "https://www.profession.hu/allas/data-analytics-intern-diakmunka-mind-diak-szovetkezet-3067811",
+      "family": "analyst-bi",
+      "work_mode": "Hibrid",
       "seniority": "junior",
       "location": "Pest county"
     },
@@ -358,10 +386,20 @@
       "location": "Pest county, Budapest"
     },
     {
-      "job_id": "3067466",
+      "job_id": "3068247",
+      "title": "Developer Data Engineer",
+      "company": "Magyar Telekom Nyrt.",
+      "url": "https://www.profession.hu/allas/developer-data-engineer-magyar-telekom-nyrt-3068247",
+      "family": "data-engineering",
+      "work_mode": "Hibrid",
+      "seniority": "3-5 years experience",
+      "location": "Pest county"
+    },
+    {
+      "job_id": "3068286",
       "title": "Development Engineer - Machine Learning",
       "company": "VAT Vakuumventile AG",
-      "url": "https://www.profession.hu/allas/development-engineer-machine-learning-vat-vakuumventile-ag-3067466",
+      "url": "https://www.profession.hu/allas/development-engineer-machine-learning-vat-vakuumventile-ag-3068286",
       "family": "data-science-ml",
       "work_mode": "",
       "seniority": "3-5 years experience",
@@ -412,16 +450,6 @@
       "title": "Holland Nyelvű Gyógyszeripari Adatelemző",
       "company": "Vision Recruitment Kft.",
       "url": "https://www.profession.hu/allas/holland-nyelvu-gyogyszeripari-adatelemzo-vision-recruitment-kft-3049580",
-      "family": "analyst-bi",
-      "work_mode": "Hibrid",
-      "seniority": "junior",
-      "location": "Pest county"
-    },
-    {
-      "job_id": "3055240",
-      "title": "Junior adatelemző/ folyamatelemző",
-      "company": "Vialto Consulting Kft.",
-      "url": "https://www.profession.hu/allas/junior-adatelemzo-folyamatelemzo-vialto-consulting-kft-3055240",
       "family": "analyst-bi",
       "work_mode": "Hibrid",
       "seniority": "junior",
@@ -608,6 +636,16 @@
       "location": "Pest county, Törökbálint"
     },
     {
+      "job_id": "3068231",
+      "title": "Senior Data Engineer",
+      "company": "Lufthansa Systems Hungária Kft.",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-lufthansa-systems-hungaria-kft-3068231",
+      "family": "data-engineering",
+      "work_mode": "Hibrid",
+      "seniority": "senior",
+      "location": "Pest county"
+    },
+    {
       "job_id": "3057782",
       "title": "Senior Data Engineer (Contract)",
       "company": "Hiflylabs Zrt.",
@@ -678,10 +716,10 @@
       "location": "Pest county"
     },
     {
-      "job_id": "3045558",
+      "job_id": "3068222",
       "title": "Senior Machine Learning Engineer",
       "company": "greeHill Europe Kft.",
-      "url": "https://www.profession.hu/allas/senior-machine-learning-engineer-greehill-europe-kft-3045558",
+      "url": "https://www.profession.hu/allas/senior-machine-learning-engineer-greehill-europe-kft-3068222",
       "family": "data-science-ml",
       "work_mode": "",
       "seniority": "junior",
@@ -738,74 +776,37 @@
       "location": "Pest county"
     },
     {
-      "job_id": "3061412",
-      "title": "AWS Agentic AI Engineer | Hungary",
-      "company": "Deloitte Zrt.",
-      "url": "https://www.profession.hu/allas/aws-agentic-ai-engineer-hungary-deloitte-zrt-3061412",
-      "family": "data-science-ml",
-      "work_mode": "Hibrid",
-      "seniority": "1-3 years experience",
-      "location": "Pest county"
-    },
-    {
-      "job_id": "3045583",
-      "title": "Developer Data Engineer",
-      "company": "Magyar Telekom Nyrt.",
-      "url": "https://www.profession.hu/allas/developer-data-engineer-magyar-telekom-nyrt-3045583",
-      "family": "data-engineering",
-      "work_mode": "Hibrid",
-      "seniority": "3-5 years experience",
-      "location": "Pest county"
-    },
-    {
-      "job_id": "3066024",
+      "job_id": "3067466",
       "title": "Development Engineer - Machine Learning",
       "company": "VAT Vakuumventile AG",
-      "url": "https://www.profession.hu/allas/development-engineer-machine-learning-vat-vakuumventile-ag-3066024",
+      "url": "https://www.profession.hu/allas/development-engineer-machine-learning-vat-vakuumventile-ag-3067466",
       "family": "data-science-ml",
       "work_mode": "",
-      "seniority": "1-3 years experience",
+      "seniority": "3-5 years experience",
       "location": "Külföld"
     },
     {
-      "job_id": "3065103",
-      "title": "Junior AI Engineer",
-      "company": "Graphisoft SE",
-      "url": "https://www.profession.hu/allas/junior-ai-engineer-graphisoft-se-3065103",
-      "family": "data-science-ml",
+      "job_id": "3055240",
+      "title": "Junior adatelemző/ folyamatelemző",
+      "company": "Vialto Consulting Kft.",
+      "url": "https://www.profession.hu/allas/junior-adatelemzo-folyamatelemzo-vialto-consulting-kft-3055240",
+      "family": "analyst-bi",
       "work_mode": "Hibrid",
       "seniority": "junior",
       "location": "Pest county"
     },
     {
-      "job_id": "3066231",
-      "title": "Material Master Data Analyst II",
-      "company": "Thermo Services (Hungary) Kft.",
-      "url": "https://www.profession.hu/allas/material-master-data-analyst-ii-thermo-services-hungary-kft-3066231",
-      "family": "analyst-bi",
-      "work_mode": "",
-      "seniority": "1-3 years experience",
-      "location": "Pest county"
-    },
-    {
-      "job_id": "3064440",
-      "title": "Senior AI Engineer (f/m/d)",
-      "company": "Siemens Energy Kft.",
-      "url": "https://www.profession.hu/allas/senior-ai-engineer-f-m-d-siemens-energy-kft-3064440",
+      "job_id": "3045558",
+      "title": "Senior Machine Learning Engineer",
+      "company": "greeHill Europe Kft.",
+      "url": "https://www.profession.hu/allas/senior-machine-learning-engineer-greehill-europe-kft-3045558",
       "family": "data-science-ml",
       "work_mode": "",
-      "seniority": "senior",
+      "seniority": "junior",
       "location": "Pest county"
     }
   ],
   "history": [
-    {
-      "completed_at": "2026-11-09T05:43:53.416547+00:00",
-      "status": "degraded",
-      "active_count": 82,
-      "new_count": 1,
-      "expired_count": 0
-    },
     {
       "completed_at": "2026-11-10T05:49:22.292177+00:00",
       "status": "degraded",
@@ -1008,6 +1009,13 @@
       "active_count": 66,
       "new_count": 3,
       "expired_count": 2
+    },
+    {
+      "completed_at": "2026-12-09T05:38:19.181195+00:00",
+      "status": "success",
+      "active_count": 65,
+      "new_count": 5,
+      "expired_count": 6
     }
   ],
   "site_url": "https://febert-aisandbox.github.io/hungary-data-jobs-monitor/",
