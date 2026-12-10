@@ -1,14 +1,11 @@
-**Hungary data jobs — 2026-12-09**
-Observed: **65** · New: **5** · No longer observed: **6**
-Junior/internship: **8** · Hybrid/remote: **36**
-Role mix: data\-engineering: 37, data\-science\-ml: 16, analyst\-bi: 12
+**Hungary data jobs — 2026-12-10**
+Observed: **64** · New: **2** · No longer observed: **3**
+Junior/internship: **7** · Hybrid/remote: **35**
+Role mix: data\-engineering: 37, data\-science\-ml: 16, analyst\-bi: 11
 
 **Noteworthy new listings**
-- [Data Analytics Intern \- diákmunka](https://www.profession.hu/allas/data-analytics-intern-diakmunka-mind-diak-szovetkezet-3067811) — Mind\-Diák Szövetkezet \(Pest county\)
-- [Developer Data Engineer](https://www.profession.hu/allas/developer-data-engineer-magyar-telekom-nyrt-3068247) — Magyar Telekom Nyrt\. \(Pest county\)
-- [Development Engineer \- Machine Learning](https://www.profession.hu/allas/development-engineer-machine-learning-vat-vakuumventile-ag-3068286) — VAT Vakuumventile AG \(Külföld\)
-- [Senior Data Engineer](https://www.profession.hu/allas/senior-data-engineer-lufthansa-systems-hungaria-kft-3068231) — Lufthansa Systems Hungária Kft\. \(Pest county\)
-- [Senior Machine Learning Engineer](https://www.profession.hu/allas/senior-machine-learning-engineer-greehill-europe-kft-3068222) — greeHill Europe Kft\. \(Pest county\)
+- [Development Engineer \- Machine Learning](https://www.profession.hu/allas/development-engineer-machine-learning-vat-vakuumventile-ag-3069001) — VAT Vakuumventile AG \(Külföld\)
+- [Diákmunka \- Data Scientist & Finance intern](https://www.profession.hu/allas/diakmunka-data-scientist-finance-intern-muisz-iskolaszovetkezet-debrecen-3068635) — MŰISZ Iskolaszövetkezet \(Hajdú\-Bihar county, Debrecen\)
 
 [Full market dashboard](https://febert-aisandbox.github.io/hungary-data-jobs-monitor/)
 _Counts are advertisements, deduplicated by Profession.hu ID; they are not hires._
