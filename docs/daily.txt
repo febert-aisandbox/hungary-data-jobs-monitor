@@ -1,11 +1,13 @@
-**Hungary data jobs — 2026-12-10**
-Observed: **64** · New: **2** · No longer observed: **3**
-Junior/internship: **7** · Hybrid/remote: **35**
-Role mix: data\-engineering: 37, data\-science\-ml: 16, analyst\-bi: 11
+**Hungary data jobs — 2026-12-11**
+Observed: **64** · New: **4** · No longer observed: **4**
+Junior/internship: **8** · Hybrid/remote: **37**
+Role mix: data\-engineering: 36, data\-science\-ml: 15, analyst\-bi: 13
 
 **Noteworthy new listings**
-- [Development Engineer \- Machine Learning](https://www.profession.hu/allas/development-engineer-machine-learning-vat-vakuumventile-ag-3069001) — VAT Vakuumventile AG \(Külföld\)
-- [Diákmunka \- Data Scientist & Finance intern](https://www.profession.hu/allas/diakmunka-data-scientist-finance-intern-muisz-iskolaszovetkezet-debrecen-3068635) — MŰISZ Iskolaszövetkezet \(Hajdú\-Bihar county, Debrecen\)
+- [Adatelemző gyakornok \- diákmunka](https://www.profession.hu/allas/adatelemzo-gyakornok-diakmunka-mind-diak-szovetkezet-3069369) — Mind\-Diák Szövetkezet \(Pest county\)
+- [Development Engineer \- Machine Learning](https://www.profession.hu/allas/development-engineer-machine-learning-vat-vakuumventile-ag-3069643) — VAT Vakuumventile AG \(Külföld\)
+- [Senior Data Engineer](https://www.profession.hu/allas/senior-data-engineer-uniqa-insurance-group-ag-magyarorszagi-fioktelepe-budapest-3069211) — UNIQA Insurance Group AG Magyarországi Fióktelepe \(Pest county, Budapest\)
+- [Ügyfélkapcsolati Adatelemző szakértő](https://www.profession.hu/allas/ugyfelkapcsolati-adatelemzo-szakerto-optesz-opus-zrt-3069312) — OPTESZ OPUS Zrt\. \(Hajdú\-Bihar county\)
 
 [Full market dashboard](https://febert-aisandbox.github.io/hungary-data-jobs-monitor/)
 _Counts are advertisements, deduplicated by Profession.hu ID; they are not hires._
