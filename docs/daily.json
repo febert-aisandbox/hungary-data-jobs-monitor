@@ -1,24 +1,24 @@
 {
-  "report_date": "2026-12-12",
-  "updated_at": "2026-12-12 06:40 CET",
+  "report_date": "2026-12-13",
+  "updated_at": "2026-12-13 06:46 CET",
   "status": "success",
-  "active_total": 66,
-  "new_total": 3,
-  "expired_total": 1,
+  "active_total": 65,
+  "new_total": 2,
+  "expired_total": 3,
   "completed_queries": 11,
   "expected_queries": 11,
   "failed_searches": [],
-  "junior_total": 8,
-  "hybrid_remote_total": 37,
+  "junior_total": 7,
+  "hybrid_remote_total": 35,
   "role_families": {
-    "data-engineering": 37,
+    "data-engineering": 38,
     "data-science-ml": 16,
-    "analyst-bi": 13
+    "analyst-bi": 11
   },
   "top_locations": [
     [
       "Pest county",
-      37
+      38
     ],
     [
       "Pest county, Debrecen",
@@ -26,7 +26,7 @@
     ],
     [
       "Pest county, Budapest",
-      6
+      5
     ],
     [
       "Pest county, Törökbálint",
@@ -41,6 +41,10 @@
       2
     ],
     [
+      "Pest county, Pilisszentiván",
+      2
+    ],
+    [
       "Borsod-Abaúj-Zemplén county, Miskolc",
       1
     ],
@@ -51,16 +55,12 @@
     [
       "Hajdú-Bihar county, Debrecen",
       1
-    ],
-    [
-      "Országos",
-      1
     ]
   ],
   "top_skills": [
     [
       "English",
-      57
+      59
     ],
     [
       "Python",
@@ -72,7 +72,7 @@
     ],
     [
       "Azure",
-      25
+      26
     ],
     [
       "AWS",
@@ -84,15 +84,15 @@
     ],
     [
       "Spark",
-      10
-    ],
-    [
-      "Machine learning",
-      7
+      11
     ],
     [
       "Docker",
       7
+    ],
+    [
+      "Machine learning",
+      6
     ],
     [
       "Tableau",
@@ -109,31 +109,22 @@
   ],
   "new_jobs": [
     {
-      "job_id": "3069984",
-      "title": "Data Engineer",
-      "company": "Bosch Group",
-      "url": "https://www.profession.hu/allas/data-engineer-bosch-group-3069984",
+      "job_id": "3070510",
+      "title": "Data Scientist",
+      "company": "McKinsey Magyarországi Fióktelepe",
+      "url": "https://www.profession.hu/allas/data-scientist-mckinsey-magyarorszagi-fioktelepe-3070510",
+      "family": "data-science-ml",
+      "work_mode": "",
+      "location": "Pest county"
+    },
+    {
+      "job_id": "3070550",
+      "title": "Senior Data Engineer",
+      "company": "Gentherm Hungary Kft.",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-gentherm-hungary-kft-pilisszentivan-3070550",
       "family": "data-engineering",
       "work_mode": "",
-      "location": "Heves county"
-    },
-    {
-      "job_id": "3063443",
-      "title": "Medior/Senior AI Engineer",
-      "company": "SnapSoft Informatikai és Szolgáltató Kft.",
-      "url": "https://www.profession.hu/allas/medior-senior-ai-engineer-snapsoft-informatikai-es-szolgaltato-kft-3063443",
-      "family": "data-science-ml",
-      "work_mode": "",
-      "location": "Pest county"
-    },
-    {
-      "job_id": "3070440",
-      "title": "Senior AI Engineer | Python & Generative AI",
-      "company": "Deloitte Zrt.",
-      "url": "https://www.profession.hu/allas/senior-ai-engineer-python-generative-ai-deloitte-zrt-3070440",
-      "family": "data-science-ml",
-      "work_mode": "",
-      "location": "Pest county"
+      "location": "Pest county, Pilisszentiván"
     }
   ],
   "active_jobs": [
@@ -156,16 +147,6 @@
       "work_mode": "",
       "seniority": "3-5 years experience",
       "location": "Pest county, Debrecen"
-    },
-    {
-      "job_id": "3050821",
-      "title": "AI/ML Engineer",
-      "company": "SnapSoft Informatikai és Szolgáltató Kft.",
-      "url": "https://www.profession.hu/allas/ai-ml-engineer-snapsoft-informatikai-es-szolgaltato-kft-3050821",
-      "family": "data-science-ml",
-      "work_mode": "",
-      "seniority": "3-5 years experience",
-      "location": "Pest county"
     },
     {
       "job_id": "3069369",
@@ -338,10 +319,10 @@
       "location": "Pest county"
     },
     {
-      "job_id": "3048049",
+      "job_id": "3070510",
       "title": "Data Scientist",
       "company": "McKinsey Magyarországi Fióktelepe",
-      "url": "https://www.profession.hu/allas/data-scientist-mckinsey-magyarorszagi-fioktelepe-3048049",
+      "url": "https://www.profession.hu/allas/data-scientist-mckinsey-magyarorszagi-fioktelepe-3070510",
       "family": "data-science-ml",
       "work_mode": "",
       "seniority": "1-3 years experience",
@@ -468,16 +449,6 @@
       "location": "Pest county"
     },
     {
-      "job_id": "3063443",
-      "title": "Medior/Senior AI Engineer",
-      "company": "SnapSoft Informatikai és Szolgáltató Kft.",
-      "url": "https://www.profession.hu/allas/medior-senior-ai-engineer-snapsoft-informatikai-es-szolgaltato-kft-3063443",
-      "family": "data-science-ml",
-      "work_mode": "",
-      "seniority": "senior",
-      "location": "Pest county"
-    },
-    {
       "job_id": "3065029",
       "title": "Microsoft Fabric Data Engineer",
       "company": "Accenture Korlátolt Felelősségű Társaság",
@@ -486,16 +457,6 @@
       "work_mode": "Hibrid",
       "seniority": "5-10 years experience",
       "location": "Pest county"
-    },
-    {
-      "job_id": "3048134",
-      "title": "SENIOR DATA ENGINEER",
-      "company": "Gentherm Hungary Kft.",
-      "url": "https://www.profession.hu/allas/senior-data-engineer-gentherm-hungary-kft-pilisszentivan-3048134",
-      "family": "data-engineering",
-      "work_mode": "",
-      "seniority": "senior",
-      "location": "Pest county, Pilisszentiván"
     },
     {
       "job_id": "3063460",
@@ -638,6 +599,16 @@
       "location": "Pest county, Budapest"
     },
     {
+      "job_id": "3070550",
+      "title": "Senior Data Engineer",
+      "company": "Gentherm Hungary Kft.",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-gentherm-hungary-kft-pilisszentivan-3070550",
+      "family": "data-engineering",
+      "work_mode": "",
+      "seniority": "senior",
+      "location": "Pest county, Pilisszentiván"
+    },
+    {
       "job_id": "3057782",
       "title": "Senior Data Engineer (Contract)",
       "company": "Hiflylabs Zrt.",
@@ -768,44 +739,47 @@
       "location": "Hajdú-Bihar county"
     },
     {
-      "job_id": "3047306",
-      "title": "Adatelemző és tervezéstámogató gyakornok - Pest - Diákmunka",
-      "company": "PannonDiák Iskolaszövetkezet",
-      "url": "https://www.profession.hu/allas/adatelemzo-es-tervezestamogato-gyakornok-pest-diakmunka-pannondiak-iskolaszovetkezet-dunaharaszti-3047306",
-      "family": "analyst-bi",
-      "work_mode": "Hibrid",
-      "seniority": "junior",
-      "location": "Pest county, Dunaharaszti"
-    },
-    {
-      "job_id": "3069643",
-      "title": "Development Engineer - Machine Learning",
-      "company": "VAT Vakuumventile AG",
-      "url": "https://www.profession.hu/allas/development-engineer-machine-learning-vat-vakuumventile-ag-3069643",
+      "job_id": "3050821",
+      "title": "AI/ML Engineer",
+      "company": "SnapSoft Informatikai és Szolgáltató Kft.",
+      "url": "https://www.profession.hu/allas/ai-ml-engineer-snapsoft-informatikai-es-szolgaltato-kft-3050821",
       "family": "data-science-ml",
       "work_mode": "",
       "seniority": "3-5 years experience",
-      "location": "Külföld"
+      "location": "Pest county"
     },
     {
-      "job_id": "3051828",
-      "title": "data analyst",
-      "company": "K&H Bank Zrt.",
-      "url": "https://www.profession.hu/allas/data-analyst-k-h-bank-zrt-budapest-3051828",
-      "family": "analyst-bi",
-      "work_mode": "Hibrid",
+      "job_id": "3048049",
+      "title": "Data Scientist",
+      "company": "McKinsey Magyarországi Fióktelepe",
+      "url": "https://www.profession.hu/allas/data-scientist-mckinsey-magyarorszagi-fioktelepe-3048049",
+      "family": "data-science-ml",
+      "work_mode": "",
       "seniority": "1-3 years experience",
-      "location": "Pest county, Budapest"
+      "location": "Pest county"
+    },
+    {
+      "job_id": "3063443",
+      "title": "Medior/Senior AI Engineer",
+      "company": "SnapSoft Informatikai és Szolgáltató Kft.",
+      "url": "https://www.profession.hu/allas/medior-senior-ai-engineer-snapsoft-informatikai-es-szolgaltato-kft-3063443",
+      "family": "data-science-ml",
+      "work_mode": "",
+      "seniority": "senior",
+      "location": "Pest county"
+    },
+    {
+      "job_id": "3048134",
+      "title": "SENIOR DATA ENGINEER",
+      "company": "Gentherm Hungary Kft.",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-gentherm-hungary-kft-pilisszentivan-3048134",
+      "family": "data-engineering",
+      "work_mode": "",
+      "seniority": "senior",
+      "location": "Pest county, Pilisszentiván"
     }
   ],
   "history": [
-    {
-      "completed_at": "2026-11-13T05:36:15.750522+00:00",
-      "status": "degraded",
-      "active_count": 94,
-      "new_count": 4,
-      "expired_count": 0
-    },
     {
       "completed_at": "2026-11-14T05:41:32.188195+00:00",
       "status": "degraded",
@@ -1008,6 +982,13 @@
       "active_count": 66,
       "new_count": 3,
       "expired_count": 1
+    },
+    {
+      "completed_at": "2026-12-13T05:46:27.679532+00:00",
+      "status": "success",
+      "active_count": 65,
+      "new_count": 2,
+      "expired_count": 3
     }
   ],
   "site_url": "https://febert-aisandbox.github.io/hungary-data-jobs-monitor/",

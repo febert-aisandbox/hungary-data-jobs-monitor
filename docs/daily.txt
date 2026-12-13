@@ -1,12 +1,11 @@
-**Hungary data jobs — 2026-12-12**
-Observed: **66** · New: **3** · No longer observed: **1**
-Junior/internship: **8** · Hybrid/remote: **37**
-Role mix: data\-engineering: 37, data\-science\-ml: 16, analyst\-bi: 13
+**Hungary data jobs — 2026-12-13**
+Observed: **65** · New: **2** · No longer observed: **3**
+Junior/internship: **7** · Hybrid/remote: **35**
+Role mix: data\-engineering: 38, data\-science\-ml: 16, analyst\-bi: 11
 
 **Noteworthy new listings**
-- [Data Engineer](https://www.profession.hu/allas/data-engineer-bosch-group-3069984) — Bosch Group \(Heves county\)
-- [Medior/Senior AI Engineer](https://www.profession.hu/allas/medior-senior-ai-engineer-snapsoft-informatikai-es-szolgaltato-kft-3063443) — SnapSoft Informatikai és Szolgáltató Kft\. \(Pest county\)
-- [Senior AI Engineer \| Python & Generative AI](https://www.profession.hu/allas/senior-ai-engineer-python-generative-ai-deloitte-zrt-3070440) — Deloitte Zrt\. \(Pest county\)
+- [Data Scientist](https://www.profession.hu/allas/data-scientist-mckinsey-magyarorszagi-fioktelepe-3070510) — McKinsey Magyarországi Fióktelepe \(Pest county\)
+- [Senior Data Engineer](https://www.profession.hu/allas/senior-data-engineer-gentherm-hungary-kft-pilisszentivan-3070550) — Gentherm Hungary Kft\. \(Pest county, Pilisszentiván\)
 
 [Full market dashboard](https://febert-aisandbox.github.io/hungary-data-jobs-monitor/)
 _Counts are advertisements, deduplicated by Profession.hu ID; they are not hires._
