@@ -1,19 +1,19 @@
 {
-  "report_date": "2026-12-14",
-  "updated_at": "2026-12-14 06:37 CET",
+  "report_date": "2026-12-15",
+  "updated_at": "2026-12-15 06:42 CET",
   "status": "success",
-  "active_total": 64,
-  "new_total": 1,
+  "active_total": 65,
+  "new_total": 3,
   "expired_total": 2,
   "completed_queries": 11,
   "expected_queries": 11,
   "failed_searches": [],
-  "junior_total": 7,
+  "junior_total": 6,
   "hybrid_remote_total": 35,
   "role_families": {
     "data-engineering": 37,
-    "data-science-ml": 16,
-    "analyst-bi": 11
+    "data-science-ml": 19,
+    "analyst-bi": 9
   },
   "top_locations": [
     [
@@ -21,16 +21,16 @@
       37
     ],
     [
-      "Pest county, Szeged",
+      "Pest county, Debrecen",
       6
     ],
     [
       "Pest county, Budapest",
-      5
+      4
     ],
     [
       "Pest county, Törökbálint",
-      3
+      4
     ],
     [
       "Pest county, Üllő",
@@ -41,7 +41,11 @@
       2
     ],
     [
-      "Pest county, Debrecen",
+      "Külföld",
+      2
+    ],
+    [
+      "Pest county, Győr",
       1
     ],
     [
@@ -51,24 +55,20 @@
     [
       "Pest county, Budaörs",
       1
-    ],
-    [
-      "Külföld",
-      1
     ]
   ],
   "top_skills": [
     [
       "English",
-      57
+      58
     ],
     [
       "Python",
-      38
+      39
     ],
     [
       "SQL",
-      34
+      35
     ],
     [
       "Azure",
@@ -76,7 +76,7 @@
     ],
     [
       "AWS",
-      18
+      19
     ],
     [
       "Power BI",
@@ -84,11 +84,11 @@
     ],
     [
       "Spark",
-      10
+      11
     ],
     [
       "Machine learning",
-      7
+      9
     ],
     [
       "Docker",
@@ -109,13 +109,31 @@
   ],
   "new_jobs": [
     {
-      "job_id": "3070730",
+      "job_id": "3071904",
       "title": "Development Engineer - Machine Learning",
       "company": "VAT Vakuumventile AG",
-      "url": "https://www.profession.hu/allas/development-engineer-machine-learning-vat-vakuumventile-ag-3070730",
+      "url": "https://www.profession.hu/allas/development-engineer-machine-learning-vat-vakuumventile-ag-3071904",
       "family": "data-science-ml",
       "work_mode": "",
       "location": "Külföld"
+    },
+    {
+      "job_id": "3071107",
+      "title": "Senior Data Scientist",
+      "company": "Yettel Hungary",
+      "url": "https://www.profession.hu/allas/senior-data-scientist-yettel-hungary-torokbalint-3071107",
+      "family": "data-science-ml",
+      "work_mode": "Hibrid",
+      "location": "Pest county, Törökbálint"
+    },
+    {
+      "job_id": "3071854",
+      "title": "Senior Data Scientist with AI product mindset",
+      "company": "Hiflylabs Zrt.",
+      "url": "https://www.profession.hu/allas/senior-data-scientist-with-ai-product-mindset-hiflylabs-zrt-3071854",
+      "family": "data-science-ml",
+      "work_mode": "",
+      "location": "Pest county"
     }
   ],
   "active_jobs": [
@@ -123,21 +141,21 @@
       "job_id": "3064357",
       "title": "AI Engineer (AWS)",
       "company": "Adesso business consulting Kft.",
-      "url": "https://www.profession.hu/allas/ai-engineer-aws-adesso-business-consulting-kft-debrecen-3064357",
+      "url": "https://www.profession.hu/allas/ai-engineer-aws-adesso-business-consulting-kft-gyor-3064357",
       "family": "data-science-ml",
       "work_mode": "Hibrid",
       "seniority": "3-5 years experience",
-      "location": "Pest county, Debrecen"
+      "location": "Pest county, Győr"
     },
     {
       "job_id": "3065278",
       "title": "AI Engineer (m/f/d)",
       "company": "Deutsche Telekom TSI Hungary Kft.",
-      "url": "https://www.profession.hu/allas/ai-engineer-m-f-d-deutsche-telekom-tsi-hungary-kft-szeged-3065278",
+      "url": "https://www.profession.hu/allas/ai-engineer-m-f-d-deutsche-telekom-tsi-hungary-kft-debrecen-3065278",
       "family": "data-science-ml",
       "work_mode": "",
       "seniority": "3-5 years experience",
-      "location": "Pest county, Szeged"
+      "location": "Pest county, Debrecen"
     },
     {
       "job_id": "3050821",
@@ -283,21 +301,21 @@
       "job_id": "3067386",
       "title": "Data Engineer (m/f/d)",
       "company": "Deutsche Telekom TSI Hungary Kft.",
-      "url": "https://www.profession.hu/allas/data-engineer-m-f-d-deutsche-telekom-tsi-hungary-kft-szeged-3067386",
+      "url": "https://www.profession.hu/allas/data-engineer-m-f-d-deutsche-telekom-tsi-hungary-kft-debrecen-3067386",
       "family": "data-engineering",
       "work_mode": "",
       "seniority": "1-3 years experience",
-      "location": "Pest county, Szeged"
+      "location": "Pest county, Debrecen"
     },
     {
       "job_id": "3052545",
       "title": "Data Engineer (m/f/d) (Multiple Seniorities)",
       "company": "Deutsche Telekom TSI Hungary Kft.",
-      "url": "https://www.profession.hu/allas/data-engineer-m-f-d-multiple-seniorities-deutsche-telekom-tsi-hungary-kft-szeged-3052545",
+      "url": "https://www.profession.hu/allas/data-engineer-m-f-d-multiple-seniorities-deutsche-telekom-tsi-hungary-kft-debrecen-3052545",
       "family": "data-engineering",
       "work_mode": "",
       "seniority": "senior",
-      "location": "Pest county, Szeged"
+      "location": "Pest county, Debrecen"
     },
     {
       "job_id": "3052506",
@@ -370,10 +388,10 @@
       "location": "Pest county"
     },
     {
-      "job_id": "3070730",
+      "job_id": "3071904",
       "title": "Development Engineer - Machine Learning",
       "company": "VAT Vakuumventile AG",
-      "url": "https://www.profession.hu/allas/development-engineer-machine-learning-vat-vakuumventile-ag-3070730",
+      "url": "https://www.profession.hu/allas/development-engineer-machine-learning-vat-vakuumventile-ag-3071904",
       "family": "data-science-ml",
       "work_mode": "",
       "seniority": "3-5 years experience",
@@ -393,11 +411,11 @@
       "job_id": "3052576",
       "title": "Expert Developer – Data Analytics & Data Engineering",
       "company": "Deutsche Telekom TSI Hungary Kft.",
-      "url": "https://www.profession.hu/allas/expert-developer-data-analytics-data-engineering-deutsche-telekom-tsi-hungary-kft-szeged-3052576",
+      "url": "https://www.profession.hu/allas/expert-developer-data-analytics-data-engineering-deutsche-telekom-tsi-hungary-kft-debrecen-3052576",
       "family": "data-engineering",
       "work_mode": "Hibrid",
       "seniority": "5-10 years experience",
-      "location": "Pest county, Szeged"
+      "location": "Pest county, Debrecen"
     },
     {
       "job_id": "3051044",
@@ -418,6 +436,16 @@
       "work_mode": "Hibrid",
       "seniority": "1-3 years experience",
       "location": "Pest county"
+    },
+    {
+      "job_id": "3065035",
+      "title": "Master Data Engineer (m/f/d)",
+      "company": "CWS International Kereskedelmi és Szolgáltató Kft.",
+      "url": "https://www.profession.hu/allas/master-data-engineer-m-f-d-cws-international-kereskedelmi-es-szolgaltato-kft-3065035",
+      "family": "data-engineering",
+      "work_mode": "Hibrid",
+      "seniority": "junior",
+      "location": "Országos"
     },
     {
       "job_id": "3056489",
@@ -613,37 +641,37 @@
       "job_id": "3052648",
       "title": "Senior Data Engineer (m/f/d) German Speaking",
       "company": "Deutsche Telekom TSI Hungary Kft.",
-      "url": "https://www.profession.hu/allas/senior-data-engineer-m-f-d-german-speaking-deutsche-telekom-tsi-hungary-kft-szeged-3052648",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-m-f-d-german-speaking-deutsche-telekom-tsi-hungary-kft-debrecen-3052648",
       "family": "data-engineering",
       "work_mode": "Távmunka",
       "seniority": "senior",
-      "location": "Pest county, Szeged"
+      "location": "Pest county, Debrecen"
     },
     {
       "job_id": "3059548",
       "title": "Senior Data Engineer (m/f/d) Power Platform",
       "company": "Deutsche Telekom TSI Hungary Kft.",
-      "url": "https://www.profession.hu/allas/senior-data-engineer-m-f-d-power-platform-deutsche-telekom-tsi-hungary-kft-szeged-3059548",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-m-f-d-power-platform-deutsche-telekom-tsi-hungary-kft-debrecen-3059548",
       "family": "data-engineering",
       "work_mode": "",
       "seniority": "senior",
-      "location": "Pest county, Szeged"
+      "location": "Pest county, Debrecen"
     },
     {
-      "job_id": "3054504",
+      "job_id": "3071107",
       "title": "Senior Data Scientist",
-      "company": "Yettel Hungary Ltd.",
-      "url": "https://www.profession.hu/allas/senior-data-scientist-yettel-hungary-ltd-torokbalint-3054504",
+      "company": "Yettel Hungary",
+      "url": "https://www.profession.hu/allas/senior-data-scientist-yettel-hungary-torokbalint-3071107",
       "family": "data-science-ml",
       "work_mode": "Hibrid",
       "seniority": "senior",
       "location": "Pest county, Törökbálint"
     },
     {
-      "job_id": "3049929",
+      "job_id": "3071854",
       "title": "Senior Data Scientist with AI product mindset",
       "company": "Hiflylabs Zrt.",
-      "url": "https://www.profession.hu/allas/senior-data-scientist-with-ai-product-mindset-hiflylabs-zrt-3049929",
+      "url": "https://www.profession.hu/allas/senior-data-scientist-with-ai-product-mindset-hiflylabs-zrt-3071854",
       "family": "data-science-ml",
       "work_mode": "",
       "seniority": "senior",
@@ -730,44 +758,37 @@
       "location": "Hajdú-Bihar county"
     },
     {
-      "job_id": "3050171",
-      "title": "HR adatelemző(1089 Budapest, Orczy út 44-46.)",
-      "company": "BÁRDI AUTÓ ZRT.",
-      "url": "https://www.profession.hu/allas/hr-adatelemzo-budapest-orczy-ut-bardi-auto-zrt-budapest-3050171",
-      "family": "analyst-bi",
+      "job_id": "3070730",
+      "title": "Development Engineer - Machine Learning",
+      "company": "VAT Vakuumventile AG",
+      "url": "https://www.profession.hu/allas/development-engineer-machine-learning-vat-vakuumventile-ag-3070730",
+      "family": "data-science-ml",
       "work_mode": "",
-      "seniority": "professional experience is not required",
-      "location": "Pest county, Budapest"
+      "seniority": "3-5 years experience",
+      "location": "Külföld"
     },
     {
-      "job_id": "3049580",
-      "title": "Holland Nyelvű Gyógyszeripari Adatelemző",
-      "company": "Vision Recruitment Kft.",
-      "url": "https://www.profession.hu/allas/holland-nyelvu-gyogyszeripari-adatelemzo-vision-recruitment-kft-3049580",
-      "family": "analyst-bi",
+      "job_id": "3054504",
+      "title": "Senior Data Scientist",
+      "company": "Yettel Hungary Ltd.",
+      "url": "https://www.profession.hu/allas/senior-data-scientist-yettel-hungary-ltd-torokbalint-3054504",
+      "family": "data-science-ml",
       "work_mode": "Hibrid",
-      "seniority": "junior",
+      "seniority": "senior",
+      "location": "Pest county, Törökbálint"
+    },
+    {
+      "job_id": "3049929",
+      "title": "Senior Data Scientist with AI product mindset",
+      "company": "Hiflylabs Zrt.",
+      "url": "https://www.profession.hu/allas/senior-data-scientist-with-ai-product-mindset-hiflylabs-zrt-3049929",
+      "family": "data-science-ml",
+      "work_mode": "",
+      "seniority": "senior",
       "location": "Pest county"
-    },
-    {
-      "job_id": "3065035",
-      "title": "Master Data Engineer (m/f/d)",
-      "company": "CWS International Kereskedelmi és Szolgáltató Kft.",
-      "url": "https://www.profession.hu/allas/master-data-engineer-m-f-d-cws-international-kereskedelmi-es-szolgaltato-kft-3065035",
-      "family": "data-engineering",
-      "work_mode": "Hibrid",
-      "seniority": "junior",
-      "location": "Országos"
     }
   ],
   "history": [
-    {
-      "completed_at": "2026-11-15T05:46:44.031660+00:00",
-      "status": "degraded",
-      "active_count": 103,
-      "new_count": 3,
-      "expired_count": 0
-    },
     {
       "completed_at": "2026-11-16T05:37:01.232087+00:00",
       "status": "degraded",
@@ -969,6 +990,13 @@
       "status": "success",
       "active_count": 64,
       "new_count": 1,
+      "expired_count": 2
+    },
+    {
+      "completed_at": "2026-12-15T05:42:59.579031+00:00",
+      "status": "success",
+      "active_count": 65,
+      "new_count": 3,
       "expired_count": 2
     }
   ],
