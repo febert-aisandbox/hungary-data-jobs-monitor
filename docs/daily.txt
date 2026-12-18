@@ -1,11 +1,7 @@
-**Hungary data jobs — 2026-12-17**
-Observed: **64** · New: **2** · No longer observed: **7**
-Junior/internship: **5** · Hybrid/remote: **38**
-Role mix: data\-engineering: 40, data\-science\-ml: 17, analyst\-bi: 7
-
-**Noteworthy new listings**
-- [Data Scientist Expert](https://www.profession.hu/allas/data-scientist-expert-yettel-hungary-torokbalint-3073195) — Yettel Hungary \(Pest county, Törökbálint\)
-- [Senior Data Engineer \- Szeged](https://www.profession.hu/allas/senior-data-engineer-szeged-lufthansa-systems-hungaria-kft-szeged-3073558) — Lufthansa Systems Hungária Kft\. \(Csongrád\-Csanád county, Szeged\)
+**Hungary data jobs — 2026-12-18**
+Observed: **57** · New: **0** · No longer observed: **7**
+Junior/internship: **4** · Hybrid/remote: **35**
+Role mix: data\-engineering: 38, data\-science\-ml: 14, analyst\-bi: 5
 
 [Full market dashboard](https://febert-aisandbox.github.io/hungary-data-jobs-monitor/)
 _Counts are advertisements, deduplicated by Profession.hu ID; they are not hires._
