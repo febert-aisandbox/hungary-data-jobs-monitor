@@ -1,47 +1,43 @@
 {
-  "report_date": "2026-12-18",
-  "updated_at": "2026-12-18 06:45 CET",
+  "report_date": "2026-12-19",
+  "updated_at": "2026-12-19 06:35 CET",
   "status": "success",
-  "active_total": 57,
-  "new_total": 0,
-  "expired_total": 7,
+  "active_total": 58,
+  "new_total": 3,
+  "expired_total": 2,
   "completed_queries": 11,
   "expected_queries": 11,
   "failed_searches": [],
   "junior_total": 4,
-  "hybrid_remote_total": 35,
+  "hybrid_remote_total": 36,
   "role_families": {
     "data-engineering": 38,
-    "data-science-ml": 14,
+    "data-science-ml": 15,
     "analyst-bi": 5
   },
   "top_locations": [
     [
       "Pest county",
-      31
+      33
     ],
     [
       "Pest county, Budapest",
       6
     ],
     [
-      "Pest county, Debrecen",
-      4
-    ],
-    [
       "Pest county, Törökbálint",
       4
     ],
     [
-      "Heves county",
+      "Pest county, Debrecen",
+      4
+    ],
+    [
+      "Pest county, Üllő",
       2
     ],
     [
       "Pest county, Győr",
-      1
-    ],
-    [
-      "Pest county, Üllő",
       1
     ],
     [
@@ -55,44 +51,48 @@
     [
       "Hajdú-Bihar county, Debrecen",
       1
+    ],
+    [
+      "Országos",
+      1
     ]
   ],
   "top_skills": [
     [
       "English",
-      52
+      53
     ],
     [
       "Python",
-      39
+      41
     ],
     [
       "SQL",
-      35
+      37
     ],
     [
       "Azure",
-      25
+      27
     ],
     [
       "AWS",
-      16
+      18
     ],
     [
       "Power BI",
-      13
+      14
     ],
     [
       "Spark",
       12
     ],
     [
-      "Docker",
+      "Machine learning",
       6
     ],
     [
-      "Machine learning",
-      5
+      "Docker",
+      6
     ],
     [
       "Tableau",
@@ -107,7 +107,35 @@
       1
     ]
   ],
-  "new_jobs": [],
+  "new_jobs": [
+    {
+      "job_id": "3072680",
+      "title": "AI/ML Engineer",
+      "company": "SnapSoft Informatikai és Szolgáltató Kft.",
+      "url": "https://www.profession.hu/allas/ai-ml-engineer-snapsoft-informatikai-es-szolgaltato-kft-3072680",
+      "family": "data-science-ml",
+      "work_mode": "",
+      "location": "Pest county"
+    },
+    {
+      "job_id": "3074501",
+      "title": "Senior Data Engineer",
+      "company": "ROSSMANN Magyarország Kft",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-rossmann-magyarorszag-kft-ullo-3074501",
+      "family": "data-engineering",
+      "work_mode": "Hibrid",
+      "location": "Pest county, Üllő"
+    },
+    {
+      "job_id": "3075226",
+      "title": "Senior Data Engineer",
+      "company": "Hiflylabs Zrt.",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-hiflylabs-zrt-3075226",
+      "family": "data-engineering",
+      "work_mode": "",
+      "location": "Pest county"
+    }
+  ],
   "active_jobs": [
     {
       "job_id": "3064357",
@@ -120,14 +148,14 @@
       "location": "Pest county, Győr"
     },
     {
-      "job_id": "3065278",
-      "title": "AI Engineer (m/f/d)",
-      "company": "Deutsche Telekom TSI Hungary Kft.",
-      "url": "https://www.profession.hu/allas/ai-engineer-m-f-d-deutsche-telekom-tsi-hungary-kft-debrecen-3065278",
+      "job_id": "3072680",
+      "title": "AI/ML Engineer",
+      "company": "SnapSoft Informatikai és Szolgáltató Kft.",
+      "url": "https://www.profession.hu/allas/ai-ml-engineer-snapsoft-informatikai-es-szolgaltato-kft-3072680",
       "family": "data-science-ml",
       "work_mode": "",
       "seniority": "3-5 years experience",
-      "location": "Pest county, Debrecen"
+      "location": "Pest county"
     },
     {
       "job_id": "3054188",
@@ -220,26 +248,6 @@
       "location": "Pest county, Budapest"
     },
     {
-      "job_id": "3052545",
-      "title": "Data Engineer (m/f/d) (Multiple Seniorities)",
-      "company": "Deutsche Telekom TSI Hungary Kft.",
-      "url": "https://www.profession.hu/allas/data-engineer-m-f-d-multiple-seniorities-deutsche-telekom-tsi-hungary-kft-debrecen-3052545",
-      "family": "data-engineering",
-      "work_mode": "",
-      "seniority": "senior",
-      "location": "Pest county, Debrecen"
-    },
-    {
-      "job_id": "3052506",
-      "title": "Data Engineer - Senior Specialist (m/f/d)",
-      "company": "Deutsche Telekom TSI Hungary Kft.",
-      "url": "https://www.profession.hu/allas/data-engineer-senior-specialist-m-f-d-deutsche-telekom-tsi-hungary-kft-3052506",
-      "family": "data-engineering",
-      "work_mode": "Hibrid",
-      "seniority": "senior",
-      "location": "Pest county"
-    },
-    {
       "job_id": "3053528",
       "title": "Data Engineer — Data Platform",
       "company": "greeHill Europe Kft.",
@@ -328,16 +336,6 @@
       "work_mode": "",
       "seniority": "junior",
       "location": "Hajdú-Bihar county, Debrecen"
-    },
-    {
-      "job_id": "3052576",
-      "title": "Expert Developer – Data Analytics & Data Engineering",
-      "company": "Deutsche Telekom TSI Hungary Kft.",
-      "url": "https://www.profession.hu/allas/expert-developer-data-analytics-data-engineering-deutsche-telekom-tsi-hungary-kft-debrecen-3052576",
-      "family": "data-engineering",
-      "work_mode": "Hibrid",
-      "seniority": "5-10 years experience",
-      "location": "Pest county, Debrecen"
     },
     {
       "job_id": "3072840",
@@ -460,16 +458,6 @@
       "location": "Pest county"
     },
     {
-      "job_id": "3052629",
-      "title": "Senior Data Engineer",
-      "company": "Hiflylabs Zrt.",
-      "url": "https://www.profession.hu/allas/senior-data-engineer-hiflylabs-zrt-3052629",
-      "family": "data-engineering",
-      "work_mode": "",
-      "seniority": "senior",
-      "location": "Pest county"
-    },
-    {
       "job_id": "3056240",
       "title": "Senior Data Engineer",
       "company": "BlackRock Hungary Kft.",
@@ -540,6 +528,26 @@
       "location": "Pest county, Pilisszentiván"
     },
     {
+      "job_id": "3074501",
+      "title": "Senior Data Engineer",
+      "company": "ROSSMANN Magyarország Kft",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-rossmann-magyarorszag-kft-ullo-3074501",
+      "family": "data-engineering",
+      "work_mode": "Hibrid",
+      "seniority": "senior",
+      "location": "Pest county, Üllő"
+    },
+    {
+      "job_id": "3075226",
+      "title": "Senior Data Engineer",
+      "company": "Hiflylabs Zrt.",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-hiflylabs-zrt-3075226",
+      "family": "data-engineering",
+      "work_mode": "",
+      "seniority": "senior",
+      "location": "Pest county"
+    },
+    {
       "job_id": "3057782",
       "title": "Senior Data Engineer (Contract)",
       "company": "Hiflylabs Zrt.",
@@ -548,16 +556,6 @@
       "work_mode": "Hibrid",
       "seniority": "senior",
       "location": "Pest county"
-    },
-    {
-      "job_id": "3052648",
-      "title": "Senior Data Engineer (m/f/d) German Speaking",
-      "company": "Deutsche Telekom TSI Hungary Kft.",
-      "url": "https://www.profession.hu/allas/senior-data-engineer-m-f-d-german-speaking-deutsche-telekom-tsi-hungary-kft-debrecen-3052648",
-      "family": "data-engineering",
-      "work_mode": "Távmunka",
-      "seniority": "senior",
-      "location": "Pest county, Debrecen"
     },
     {
       "job_id": "3073558",
@@ -660,34 +658,67 @@
       "location": "Hajdú-Bihar county"
     },
     {
-      "job_id": "3059762",
-      "title": "Data Engineer",
-      "company": "Bosch Group",
-      "url": "https://www.profession.hu/allas/data-engineer-bosch-group-3059762",
-      "family": "data-engineering",
+      "job_id": "3065278",
+      "title": "AI Engineer (m/f/d)",
+      "company": "Deutsche Telekom TSI Hungary Kft.",
+      "url": "https://www.profession.hu/allas/ai-engineer-m-f-d-deutsche-telekom-tsi-hungary-kft-debrecen-3065278",
+      "family": "data-science-ml",
       "work_mode": "",
       "seniority": "3-5 years experience",
-      "location": "Heves county"
+      "location": "Pest county, Debrecen"
     },
     {
-      "job_id": "3069984",
-      "title": "Data Engineer",
-      "company": "Bosch Group",
-      "url": "https://www.profession.hu/allas/data-engineer-bosch-group-3069984",
+      "job_id": "3052545",
+      "title": "Data Engineer (m/f/d) (Multiple Seniorities)",
+      "company": "Deutsche Telekom TSI Hungary Kft.",
+      "url": "https://www.profession.hu/allas/data-engineer-m-f-d-multiple-seniorities-deutsche-telekom-tsi-hungary-kft-debrecen-3052545",
       "family": "data-engineering",
       "work_mode": "",
-      "seniority": "3-5 years experience",
-      "location": "Heves county"
+      "seniority": "senior",
+      "location": "Pest county, Debrecen"
+    },
+    {
+      "job_id": "3052506",
+      "title": "Data Engineer - Senior Specialist (m/f/d)",
+      "company": "Deutsche Telekom TSI Hungary Kft.",
+      "url": "https://www.profession.hu/allas/data-engineer-senior-specialist-m-f-d-deutsche-telekom-tsi-hungary-kft-3052506",
+      "family": "data-engineering",
+      "work_mode": "Hibrid",
+      "seniority": "senior",
+      "location": "Pest county"
+    },
+    {
+      "job_id": "3052576",
+      "title": "Expert Developer – Data Analytics & Data Engineering",
+      "company": "Deutsche Telekom TSI Hungary Kft.",
+      "url": "https://www.profession.hu/allas/expert-developer-data-analytics-data-engineering-deutsche-telekom-tsi-hungary-kft-debrecen-3052576",
+      "family": "data-engineering",
+      "work_mode": "Hibrid",
+      "seniority": "5-10 years experience",
+      "location": "Pest county, Debrecen"
+    },
+    {
+      "job_id": "3052629",
+      "title": "Senior Data Engineer",
+      "company": "Hiflylabs Zrt.",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-hiflylabs-zrt-3052629",
+      "family": "data-engineering",
+      "work_mode": "",
+      "seniority": "senior",
+      "location": "Pest county"
+    },
+    {
+      "job_id": "3052648",
+      "title": "Senior Data Engineer (m/f/d) German Speaking",
+      "company": "Deutsche Telekom TSI Hungary Kft.",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-m-f-d-german-speaking-deutsche-telekom-tsi-hungary-kft-debrecen-3052648",
+      "family": "data-engineering",
+      "work_mode": "Távmunka",
+      "seniority": "senior",
+      "location": "Pest county, Debrecen"
     }
   ],
   "history": [
-    {
-      "completed_at": "2026-11-19T05:38:58.677561+00:00",
-      "status": "degraded",
-      "active_count": 120,
-      "new_count": 3,
-      "expired_count": 0
-    },
     {
       "completed_at": "2026-11-20T05:44:41.997553+00:00",
       "status": "degraded",
@@ -890,6 +921,13 @@
       "active_count": 57,
       "new_count": 0,
       "expired_count": 7
+    },
+    {
+      "completed_at": "2026-12-19T05:35:44.387117+00:00",
+      "status": "success",
+      "active_count": 58,
+      "new_count": 3,
+      "expired_count": 2
     }
   ],
   "site_url": "https://febert-aisandbox.github.io/hungary-data-jobs-monitor/",
