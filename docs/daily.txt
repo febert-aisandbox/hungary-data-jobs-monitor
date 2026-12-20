@@ -1,12 +1,11 @@
-**Hungary data jobs — 2026-12-19**
-Observed: **58** · New: **3** · No longer observed: **2**
-Junior/internship: **4** · Hybrid/remote: **36**
-Role mix: data\-engineering: 38, data\-science\-ml: 15, analyst\-bi: 5
+**Hungary data jobs — 2026-12-20**
+Observed: **54** · New: **2** · No longer observed: **6**
+Junior/internship: **4** · Hybrid/remote: **33**
+Role mix: data\-engineering: 35, data\-science\-ml: 14, analyst\-bi: 5
 
 **Noteworthy new listings**
-- [AI/ML Engineer](https://www.profession.hu/allas/ai-ml-engineer-snapsoft-informatikai-es-szolgaltato-kft-3072680) — SnapSoft Informatikai és Szolgáltató Kft\. \(Pest county\)
-- [Senior Data Engineer](https://www.profession.hu/allas/senior-data-engineer-rossmann-magyarorszag-kft-ullo-3074501) — ROSSMANN Magyarország Kft \(Pest county, Üllő\)
-- [Senior Data Engineer](https://www.profession.hu/allas/senior-data-engineer-hiflylabs-zrt-3075226) — Hiflylabs Zrt\. \(Pest county\)
+- [Data Engineer](https://www.profession.hu/allas/data-engineer-msci-kft-3075294) — MSCI Kft\. \(Pest county\)
+- [Data Engineer — Data Platform](https://www.profession.hu/allas/data-engineer-data-platform-greehill-europe-kft-3075314) — greeHill Europe Kft\. \(Pest county\)
 
 [Full market dashboard](https://febert-aisandbox.github.io/hungary-data-jobs-monitor/)
 _Counts are advertisements, deduplicated by Profession.hu ID; they are not hires._
