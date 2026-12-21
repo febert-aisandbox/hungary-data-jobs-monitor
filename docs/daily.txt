@@ -1,11 +1,15 @@
-**Hungary data jobs — 2026-12-20**
-Observed: **54** · New: **2** · No longer observed: **6**
-Junior/internship: **4** · Hybrid/remote: **33**
+**Hungary data jobs — 2026-12-21**
+Observed: **54** · New: **6** · No longer observed: **6**
+Junior/internship: **4** · Hybrid/remote: **35**
 Role mix: data\-engineering: 35, data\-science\-ml: 14, analyst\-bi: 5
 
 **Noteworthy new listings**
-- [Data Engineer](https://www.profession.hu/allas/data-engineer-msci-kft-3075294) — MSCI Kft\. \(Pest county\)
-- [Data Engineer — Data Platform](https://www.profession.hu/allas/data-engineer-data-platform-greehill-europe-kft-3075314) — greeHill Europe Kft\. \(Pest county\)
+- [AI Engineer \(m/f/d\)](https://www.profession.hu/allas/ai-engineer-m-f-d-deutsche-telekom-tsi-hungary-kft-debrecen-3065278) — Deutsche Telekom TSI Hungary Kft\. \(Pest county, Debrecen\)
+- [Data Engineer \(m/f/d\) \(Multiple Seniorities\)](https://www.profession.hu/allas/data-engineer-m-f-d-multiple-seniorities-deutsche-telekom-tsi-hungary-kft-3075441) — Deutsche Telekom TSI Hungary Kft\. \(Pest county\)
+- [Data Engineer \- Senior Specialist \(m/f/d\)](https://www.profession.hu/allas/data-engineer-senior-specialist-m-f-d-deutsche-telekom-tsi-hungary-kft-3075454) — Deutsche Telekom TSI Hungary Kft\. \(Pest county\)
+- [Expert Developer – Data Analytics & Data Engineering](https://www.profession.hu/allas/expert-developer-data-analytics-data-engineering-deutsche-telekom-tsi-hungary-kft-3075399) — Deutsche Telekom TSI Hungary Kft\. \(Pest county\)
+- [Senior AI Engineer](https://www.profession.hu/allas/senior-ai-engineer-yettel-hungary-ltd-torokbalint-3075465) — Yettel Hungary Ltd\. \(Pest county, Törökbálint\)
+- [Senior Data Engineer \(m/f/d\) German Speaking](https://www.profession.hu/allas/senior-data-engineer-m-f-d-german-speaking-deutsche-telekom-tsi-hungary-kft-3075427) — Deutsche Telekom TSI Hungary Kft\. \(Pest county\)
 
 [Full market dashboard](https://febert-aisandbox.github.io/hungary-data-jobs-monitor/)
 _Counts are advertisements, deduplicated by Profession.hu ID; they are not hires._
