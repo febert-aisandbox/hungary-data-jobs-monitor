@@ -1,15 +1,15 @@
-**Hungary data jobs — 2026-12-21**
-Observed: **54** · New: **6** · No longer observed: **6**
-Junior/internship: **4** · Hybrid/remote: **35**
-Role mix: data\-engineering: 35, data\-science\-ml: 14, analyst\-bi: 5
+**Hungary data jobs — 2026-12-22**
+⚠️ Partial coverage: **10/11 searches** completed; no expirations were recorded.
+Observed: **59** · New: **5** · No longer observed: **0**
+Junior/internship: **4** · Hybrid/remote: **37**
+Role mix: data\-engineering: 39, data\-science\-ml: 15, analyst\-bi: 5
 
 **Noteworthy new listings**
-- [AI Engineer \(m/f/d\)](https://www.profession.hu/allas/ai-engineer-m-f-d-deutsche-telekom-tsi-hungary-kft-debrecen-3065278) — Deutsche Telekom TSI Hungary Kft\. \(Pest county, Debrecen\)
-- [Data Engineer \(m/f/d\) \(Multiple Seniorities\)](https://www.profession.hu/allas/data-engineer-m-f-d-multiple-seniorities-deutsche-telekom-tsi-hungary-kft-3075441) — Deutsche Telekom TSI Hungary Kft\. \(Pest county\)
-- [Data Engineer \- Senior Specialist \(m/f/d\)](https://www.profession.hu/allas/data-engineer-senior-specialist-m-f-d-deutsche-telekom-tsi-hungary-kft-3075454) — Deutsche Telekom TSI Hungary Kft\. \(Pest county\)
-- [Expert Developer – Data Analytics & Data Engineering](https://www.profession.hu/allas/expert-developer-data-analytics-data-engineering-deutsche-telekom-tsi-hungary-kft-3075399) — Deutsche Telekom TSI Hungary Kft\. \(Pest county\)
-- [Senior AI Engineer](https://www.profession.hu/allas/senior-ai-engineer-yettel-hungary-ltd-torokbalint-3075465) — Yettel Hungary Ltd\. \(Pest county, Törökbálint\)
-- [Senior Data Engineer \(m/f/d\) German Speaking](https://www.profession.hu/allas/senior-data-engineer-m-f-d-german-speaking-deutsche-telekom-tsi-hungary-kft-3075427) — Deutsche Telekom TSI Hungary Kft\. \(Pest county\)
+- [Adatmérnök \(Medior Data Engineer\)](https://www.profession.hu/allas/adatmernok-medior-data-engineer-rossmann-magyarorszag-kft-ullo-3076469) — ROSSMANN Magyarország Kft \(Pest county, Üllő\)
+- [Analytics Engineer \(EMEA\)](https://www.profession.hu/allas/analytics-engineer-emea-infinite-lambda-kft-miskolc-3076417) — Infinite Lambda Kft\. \(Borsod\-Abaúj\-Zemplén county, Miskolc\)
+- [BI Developer/Data Engineer](https://www.profession.hu/allas/bi-developer-data-engineer-blackbelt-technology-kft-3076429) — BlackBelt Technology Kft\. \(Pest county\)
+- [Lead AI Engineer](https://www.profession.hu/allas/lead-ai-engineer-hydro-extrusion-hungary-kft-budapest-3075602) — Hydro Extrusion Hungary Kft\. \(Pest county, Budapest\)
+- [Senior Data Engineer \(Databricks\)](https://www.profession.hu/allas/senior-data-engineer-databricks-united-consult-zrt-3076456) — UNITED CONSULT Zrt\. \(Pest county\)
 
 [Full market dashboard](https://febert-aisandbox.github.io/hungary-data-jobs-monitor/)
 _Counts are advertisements, deduplicated by Profession.hu ID; they are not hires._
