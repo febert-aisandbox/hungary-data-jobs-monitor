@@ -1,12 +1,12 @@
-**Hungary data jobs — 2026-12-23**
+**Hungary data jobs — 2026-12-24**
 ⚠️ Partial coverage: **10/11 searches** completed; no expirations were recorded.
-Observed: **61** · New: **2** · No longer observed: **0**
-Junior/internship: **4** · Hybrid/remote: **38**
-Role mix: data\-engineering: 40, data\-science\-ml: 16, analyst\-bi: 5
+Observed: **63** · New: **2** · No longer observed: **0**
+Junior/internship: **4** · Hybrid/remote: **39**
+Role mix: data\-engineering: 42, data\-science\-ml: 16, analyst\-bi: 5
 
 **Noteworthy new listings**
-- [Senior AI Engineer \| Python & Generative AI](https://www.profession.hu/allas/senior-ai-engineer-python-generative-ai-deloitte-zrt-3070440) — Deloitte Zrt\. \(Pest county\)
-- [Senior Data Engineer, Vice President](https://www.profession.hu/allas/senior-data-engineer-vice-president-blackrock-hungary-kft-3077024) — BlackRock Hungary Kft\. \(Pest county\)
+- [Big Data Engineer](https://www.profession.hu/allas/big-data-engineer-pont-systems-zrt-3077422) — Pont Systems Zrt\. \(Pest county\)
+- [Data engineer](https://www.profession.hu/allas/data-engineer-kontron-hungary-kft-budaors-3077463) — Kontron Hungary Kft\. \(Pest county, Budaörs\)
 
 [Full market dashboard](https://febert-aisandbox.github.io/hungary-data-jobs-monitor/)
 _Counts are advertisements, deduplicated by Profession.hu ID; they are not hires._

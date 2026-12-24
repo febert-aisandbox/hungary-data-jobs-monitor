@@ -1,8 +1,8 @@
 {
-  "report_date": "2026-12-23",
-  "updated_at": "2026-12-23 06:40 CET",
+  "report_date": "2026-12-24",
+  "updated_at": "2026-12-24 06:44 CET",
   "status": "degraded",
-  "active_total": 61,
+  "active_total": 63,
   "new_total": 2,
   "expired_total": 0,
   "completed_queries": 10,
@@ -11,16 +11,16 @@
     "business intelligence"
   ],
   "junior_total": 4,
-  "hybrid_remote_total": 38,
+  "hybrid_remote_total": 39,
   "role_families": {
-    "data-engineering": 40,
+    "data-engineering": 42,
     "data-science-ml": 16,
     "analyst-bi": 5
   },
   "top_locations": [
     [
       "Pest county",
-      34
+      35
     ],
     [
       "Pest county, Budapest",
@@ -28,7 +28,7 @@
     ],
     [
       "Pest county, Debrecen",
-      5
+      4
     ],
     [
       "Pest county, Törökbálint",
@@ -44,6 +44,10 @@
     ],
     [
       "Pest county, Budaörs",
+      2
+    ],
+    [
+      "Pest county, Győr",
       1
     ],
     [
@@ -51,18 +55,14 @@
       1
     ],
     [
-      "Pest county, Pilisszentiván",
-      1
-    ],
-    [
-      "Csongrád-Csanád county, Szeged",
+      "Országos",
       1
     ]
   ],
   "top_skills": [
     [
       "English",
-      57
+      59
     ],
     [
       "Python",
@@ -70,11 +70,11 @@
     ],
     [
       "SQL",
-      39
+      41
     ],
     [
       "Azure",
-      27
+      30
     ],
     [
       "AWS",
@@ -82,11 +82,11 @@
     ],
     [
       "Power BI",
-      15
+      16
     ],
     [
       "Spark",
-      11
+      12
     ],
     [
       "Machine learning",
@@ -111,22 +111,22 @@
   ],
   "new_jobs": [
     {
-      "job_id": "3070440",
-      "title": "Senior AI Engineer | Python & Generative AI",
-      "company": "Deloitte Zrt.",
-      "url": "https://www.profession.hu/allas/senior-ai-engineer-python-generative-ai-deloitte-zrt-3070440",
-      "family": "data-science-ml",
+      "job_id": "3077422",
+      "title": "Big Data Engineer",
+      "company": "Pont Systems Zrt.",
+      "url": "https://www.profession.hu/allas/big-data-engineer-pont-systems-zrt-3077422",
+      "family": "data-engineering",
       "work_mode": "",
       "location": "Pest county"
     },
     {
-      "job_id": "3077024",
-      "title": "Senior Data Engineer, Vice President",
-      "company": "BlackRock Hungary Kft.",
-      "url": "https://www.profession.hu/allas/senior-data-engineer-vice-president-blackrock-hungary-kft-3077024",
+      "job_id": "3077463",
+      "title": "Data engineer",
+      "company": "Kontron Hungary Kft.",
+      "url": "https://www.profession.hu/allas/data-engineer-kontron-hungary-kft-budaors-3077463",
       "family": "data-engineering",
       "work_mode": "Hibrid",
-      "location": "Pest county"
+      "location": "Pest county, Budaörs"
     }
   ],
   "active_jobs": [
@@ -134,11 +134,11 @@
       "job_id": "3064357",
       "title": "AI Engineer (AWS)",
       "company": "Adesso business consulting Kft.",
-      "url": "https://www.profession.hu/allas/ai-engineer-aws-adesso-business-consulting-kft-debrecen-3064357",
+      "url": "https://www.profession.hu/allas/ai-engineer-aws-adesso-business-consulting-kft-gyor-3064357",
       "family": "data-science-ml",
       "work_mode": "Hibrid",
       "seniority": "3-5 years experience",
-      "location": "Pest county, Debrecen"
+      "location": "Pest county, Győr"
     },
     {
       "job_id": "3065278",
@@ -181,16 +181,6 @@
       "location": "Borsod-Abaúj-Zemplén county, Miskolc"
     },
     {
-      "job_id": "3064823",
-      "title": "Azure Data Engineer",
-      "company": "AutoWallis Nyrt",
-      "url": "https://www.profession.hu/allas/azure-data-engineer-autowallis-nyrt-3064823",
-      "family": "data-engineering",
-      "work_mode": "Hibrid",
-      "seniority": "3-5 years experience",
-      "location": "Pest county"
-    },
-    {
       "job_id": "3076429",
       "title": "BI Developer/Data Engineer",
       "company": "BlackBelt Technology Kft.",
@@ -201,10 +191,10 @@
       "location": "Pest county"
     },
     {
-      "job_id": "3056383",
+      "job_id": "3077422",
       "title": "Big Data Engineer",
       "company": "Pont Systems Zrt.",
-      "url": "https://www.profession.hu/allas/big-data-engineer-pont-systems-zrt-3056383",
+      "url": "https://www.profession.hu/allas/big-data-engineer-pont-systems-zrt-3077422",
       "family": "data-engineering",
       "work_mode": "",
       "seniority": "3-5 years experience",
@@ -301,16 +291,6 @@
       "location": "Pest county, Budapest"
     },
     {
-      "job_id": "3056423",
-      "title": "Data engineer",
-      "company": "Kontron Hungary Kft.",
-      "url": "https://www.profession.hu/allas/data-engineer-kontron-hungary-kft-budaors-3056423",
-      "family": "data-engineering",
-      "work_mode": "Hibrid",
-      "seniority": "senior",
-      "location": "Pest county, Budaörs"
-    },
-    {
       "job_id": "3072278",
       "title": "Data engineer",
       "company": "Raiffeisen Software GmbH Magyarországi Fióktelepe",
@@ -319,6 +299,16 @@
       "work_mode": "Hibrid",
       "seniority": "3-5 years experience",
       "location": "Pest county, Budapest"
+    },
+    {
+      "job_id": "3077463",
+      "title": "Data engineer",
+      "company": "Kontron Hungary Kft.",
+      "url": "https://www.profession.hu/allas/data-engineer-kontron-hungary-kft-budaors-3077463",
+      "family": "data-engineering",
+      "work_mode": "Hibrid",
+      "seniority": "senior",
+      "location": "Pest county, Budaörs"
     },
     {
       "job_id": "3068635",
@@ -369,6 +359,16 @@
       "work_mode": "Hibrid",
       "seniority": "senior",
       "location": "Pest county, Budapest"
+    },
+    {
+      "job_id": "3065035",
+      "title": "Master Data Engineer (m/f/d)",
+      "company": "CWS International Kereskedelmi és Szolgáltató Kft.",
+      "url": "https://www.profession.hu/allas/master-data-engineer-m-f-d-cws-international-kereskedelmi-es-szolgaltato-kft-3065035",
+      "family": "data-engineering",
+      "work_mode": "Hibrid",
+      "seniority": "junior",
+      "location": "Országos"
     },
     {
       "job_id": "3056489",
@@ -671,6 +671,36 @@
       "location": "Hajdú-Bihar county"
     },
     {
+      "job_id": "3064823",
+      "title": "Azure Data Engineer",
+      "company": "AutoWallis Nyrt",
+      "url": "https://www.profession.hu/allas/azure-data-engineer-autowallis-nyrt-3064823",
+      "family": "data-engineering",
+      "work_mode": "Hibrid",
+      "seniority": "3-5 years experience",
+      "location": "Pest county"
+    },
+    {
+      "job_id": "3056383",
+      "title": "Big Data Engineer",
+      "company": "Pont Systems Zrt.",
+      "url": "https://www.profession.hu/allas/big-data-engineer-pont-systems-zrt-3056383",
+      "family": "data-engineering",
+      "work_mode": "",
+      "seniority": "3-5 years experience",
+      "location": "Pest county"
+    },
+    {
+      "job_id": "3056423",
+      "title": "Data engineer",
+      "company": "Kontron Hungary Kft.",
+      "url": "https://www.profession.hu/allas/data-engineer-kontron-hungary-kft-budaors-3056423",
+      "family": "data-engineering",
+      "work_mode": "Hibrid",
+      "seniority": "senior",
+      "location": "Pest county, Budaörs"
+    },
+    {
       "job_id": "3075454",
       "title": "Data Engineer - Senior Specialist (m/f/d)",
       "company": "Deutsche Telekom TSI Hungary Kft.",
@@ -699,16 +729,6 @@
       "work_mode": "Hibrid",
       "seniority": "3-5 years experience",
       "location": "Pest county"
-    },
-    {
-      "job_id": "3065035",
-      "title": "Master Data Engineer (m/f/d)",
-      "company": "CWS International Kereskedelmi és Szolgáltató Kft.",
-      "url": "https://www.profession.hu/allas/master-data-engineer-m-f-d-cws-international-kereskedelmi-es-szolgaltato-kft-3065035",
-      "family": "data-engineering",
-      "work_mode": "Hibrid",
-      "seniority": "junior",
-      "location": "Országos"
     },
     {
       "job_id": "3056240",
@@ -742,13 +762,6 @@
     }
   ],
   "history": [
-    {
-      "completed_at": "2026-11-24T05:37:23.605782+00:00",
-      "status": "degraded",
-      "active_count": 134,
-      "new_count": 5,
-      "expired_count": 0
-    },
     {
       "completed_at": "2026-11-25T05:43:23.666737+00:00",
       "status": "degraded",
@@ -949,6 +962,13 @@
       "completed_at": "2026-12-23T05:40:15.761206+00:00",
       "status": "degraded",
       "active_count": 61,
+      "new_count": 2,
+      "expired_count": 0
+    },
+    {
+      "completed_at": "2026-12-24T05:44:33.801802+00:00",
+      "status": "degraded",
+      "active_count": 63,
       "new_count": 2,
       "expired_count": 0
     }
