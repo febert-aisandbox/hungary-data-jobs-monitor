@@ -1,12 +1,12 @@
-**Hungary data jobs — 2026-12-24**
+**Hungary data jobs — 2026-12-25**
 ⚠️ Partial coverage: **10/11 searches** completed; no expirations were recorded.
-Observed: **63** · New: **2** · No longer observed: **0**
-Junior/internship: **4** · Hybrid/remote: **39**
-Role mix: data\-engineering: 42, data\-science\-ml: 16, analyst\-bi: 5
+Observed: **65** · New: **2** · No longer observed: **0**
+Junior/internship: **4** · Hybrid/remote: **41**
+Role mix: data\-engineering: 44, data\-science\-ml: 16, analyst\-bi: 5
 
 **Noteworthy new listings**
-- [Big Data Engineer](https://www.profession.hu/allas/big-data-engineer-pont-systems-zrt-3077422) — Pont Systems Zrt\. \(Pest county\)
-- [Data engineer](https://www.profession.hu/allas/data-engineer-kontron-hungary-kft-budaors-3077463) — Kontron Hungary Kft\. \(Pest county, Budaörs\)
+- [Medior Data Engineer](https://www.profession.hu/allas/medior-data-engineer-accenture-korlatolt-felelossegu-tarsasag-3077708) — Accenture Korlátolt Felelősségű Társaság \(Pest county\)
+- [Senior Data Engineer](https://www.profession.hu/allas/senior-data-engineer-accenture-korlatolt-felelossegu-tarsasag-3077699) — Accenture Korlátolt Felelősségű Társaság \(Pest county\)
 
 [Full market dashboard](https://febert-aisandbox.github.io/hungary-data-jobs-monitor/)
 _Counts are advertisements, deduplicated by Profession.hu ID; they are not hires._

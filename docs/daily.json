@@ -1,8 +1,8 @@
 {
-  "report_date": "2026-12-24",
-  "updated_at": "2026-12-24 06:44 CET",
+  "report_date": "2026-12-25",
+  "updated_at": "2026-12-25 06:48 CET",
   "status": "degraded",
-  "active_total": 63,
+  "active_total": 65,
   "new_total": 2,
   "expired_total": 0,
   "completed_queries": 10,
@@ -11,23 +11,23 @@
     "business intelligence"
   ],
   "junior_total": 4,
-  "hybrid_remote_total": 39,
+  "hybrid_remote_total": 41,
   "role_families": {
-    "data-engineering": 42,
+    "data-engineering": 44,
     "data-science-ml": 16,
     "analyst-bi": 5
   },
   "top_locations": [
     [
       "Pest county",
-      35
+      37
     ],
     [
       "Pest county, Budapest",
       7
     ],
     [
-      "Pest county, Debrecen",
+      "Pest county, Pécs",
       4
     ],
     [
@@ -47,38 +47,38 @@
       2
     ],
     [
-      "Pest county, Győr",
-      1
-    ],
-    [
       "Hajdú-Bihar county, Debrecen",
       1
     ],
     [
-      "Országos",
+      "Pest county, Pilisszentiván",
+      1
+    ],
+    [
+      "Csongrád-Csanád county, Szeged",
       1
     ]
   ],
   "top_skills": [
     [
       "English",
-      59
+      61
     ],
     [
       "Python",
-      43
+      45
     ],
     [
       "SQL",
-      41
+      43
     ],
     [
       "Azure",
-      30
+      32
     ],
     [
       "AWS",
-      17
+      19
     ],
     [
       "Power BI",
@@ -111,22 +111,22 @@
   ],
   "new_jobs": [
     {
-      "job_id": "3077422",
-      "title": "Big Data Engineer",
-      "company": "Pont Systems Zrt.",
-      "url": "https://www.profession.hu/allas/big-data-engineer-pont-systems-zrt-3077422",
+      "job_id": "3077708",
+      "title": "Medior Data Engineer",
+      "company": "Accenture Korlátolt Felelősségű Társaság",
+      "url": "https://www.profession.hu/allas/medior-data-engineer-accenture-korlatolt-felelossegu-tarsasag-3077708",
       "family": "data-engineering",
-      "work_mode": "",
+      "work_mode": "Hibrid",
       "location": "Pest county"
     },
     {
-      "job_id": "3077463",
-      "title": "Data engineer",
-      "company": "Kontron Hungary Kft.",
-      "url": "https://www.profession.hu/allas/data-engineer-kontron-hungary-kft-budaors-3077463",
+      "job_id": "3077699",
+      "title": "Senior Data Engineer",
+      "company": "Accenture Korlátolt Felelősségű Társaság",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-accenture-korlatolt-felelossegu-tarsasag-3077699",
       "family": "data-engineering",
       "work_mode": "Hibrid",
-      "location": "Pest county, Budaörs"
+      "location": "Pest county"
     }
   ],
   "active_jobs": [
@@ -134,21 +134,11 @@
       "job_id": "3064357",
       "title": "AI Engineer (AWS)",
       "company": "Adesso business consulting Kft.",
-      "url": "https://www.profession.hu/allas/ai-engineer-aws-adesso-business-consulting-kft-gyor-3064357",
+      "url": "https://www.profession.hu/allas/ai-engineer-aws-adesso-business-consulting-kft-pecs-3064357",
       "family": "data-science-ml",
       "work_mode": "Hibrid",
       "seniority": "3-5 years experience",
-      "location": "Pest county, Győr"
-    },
-    {
-      "job_id": "3065278",
-      "title": "AI Engineer (m/f/d)",
-      "company": "Deutsche Telekom TSI Hungary Kft.",
-      "url": "https://www.profession.hu/allas/ai-engineer-m-f-d-deutsche-telekom-tsi-hungary-kft-debrecen-3065278",
-      "family": "data-science-ml",
-      "work_mode": "",
-      "seniority": "3-5 years experience",
-      "location": "Pest county, Debrecen"
+      "location": "Pest county, Pécs"
     },
     {
       "job_id": "3072680",
@@ -244,11 +234,11 @@
       "job_id": "3075441",
       "title": "Data Engineer (m/f/d) (Multiple Seniorities)",
       "company": "Deutsche Telekom TSI Hungary Kft.",
-      "url": "https://www.profession.hu/allas/data-engineer-m-f-d-multiple-seniorities-deutsche-telekom-tsi-hungary-kft-debrecen-3075441",
+      "url": "https://www.profession.hu/allas/data-engineer-m-f-d-multiple-seniorities-deutsche-telekom-tsi-hungary-kft-pecs-3075441",
       "family": "data-engineering",
       "work_mode": "",
       "seniority": "senior",
-      "location": "Pest county, Debrecen"
+      "location": "Pest county, Pécs"
     },
     {
       "job_id": "3075314",
@@ -324,11 +314,11 @@
       "job_id": "3075399",
       "title": "Expert Developer – Data Analytics & Data Engineering",
       "company": "Deutsche Telekom TSI Hungary Kft.",
-      "url": "https://www.profession.hu/allas/expert-developer-data-analytics-data-engineering-deutsche-telekom-tsi-hungary-kft-debrecen-3075399",
+      "url": "https://www.profession.hu/allas/expert-developer-data-analytics-data-engineering-deutsche-telekom-tsi-hungary-kft-pecs-3075399",
       "family": "data-engineering",
       "work_mode": "Hibrid",
       "seniority": "5-10 years experience",
-      "location": "Pest county, Debrecen"
+      "location": "Pest county, Pécs"
     },
     {
       "job_id": "3072840",
@@ -361,20 +351,10 @@
       "location": "Pest county, Budapest"
     },
     {
-      "job_id": "3065035",
-      "title": "Master Data Engineer (m/f/d)",
-      "company": "CWS International Kereskedelmi és Szolgáltató Kft.",
-      "url": "https://www.profession.hu/allas/master-data-engineer-m-f-d-cws-international-kereskedelmi-es-szolgaltato-kft-3065035",
-      "family": "data-engineering",
-      "work_mode": "Hibrid",
-      "seniority": "junior",
-      "location": "Országos"
-    },
-    {
-      "job_id": "3056489",
+      "job_id": "3077708",
       "title": "Medior Data Engineer",
       "company": "Accenture Korlátolt Felelősségű Társaság",
-      "url": "https://www.profession.hu/allas/medior-data-engineer-accenture-korlatolt-felelossegu-tarsasag-3056489",
+      "url": "https://www.profession.hu/allas/medior-data-engineer-accenture-korlatolt-felelossegu-tarsasag-3077708",
       "family": "data-engineering",
       "work_mode": "Hibrid",
       "seniority": "1-3 years experience",
@@ -461,16 +441,6 @@
       "location": "Pest county"
     },
     {
-      "job_id": "3056478",
-      "title": "Senior Data Engineer",
-      "company": "Accenture Korlátolt Felelősségű Társaság",
-      "url": "https://www.profession.hu/allas/senior-data-engineer-accenture-korlatolt-felelossegu-tarsasag-3056478",
-      "family": "data-engineering",
-      "work_mode": "Hibrid",
-      "seniority": "senior",
-      "location": "Pest county"
-    },
-    {
       "job_id": "3059529",
       "title": "Senior Data Engineer",
       "company": "Yettel Hungary Ltd.",
@@ -531,6 +501,16 @@
       "location": "Pest county"
     },
     {
+      "job_id": "3077699",
+      "title": "Senior Data Engineer",
+      "company": "Accenture Korlátolt Felelősségű Társaság",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-accenture-korlatolt-felelossegu-tarsasag-3077699",
+      "family": "data-engineering",
+      "work_mode": "Hibrid",
+      "seniority": "senior",
+      "location": "Pest county"
+    },
+    {
       "job_id": "3057782",
       "title": "Senior Data Engineer (Contract)",
       "company": "Hiflylabs Zrt.",
@@ -554,11 +534,11 @@
       "job_id": "3075427",
       "title": "Senior Data Engineer (m/f/d) German Speaking",
       "company": "Deutsche Telekom TSI Hungary Kft.",
-      "url": "https://www.profession.hu/allas/senior-data-engineer-m-f-d-german-speaking-deutsche-telekom-tsi-hungary-kft-debrecen-3075427",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-m-f-d-german-speaking-deutsche-telekom-tsi-hungary-kft-pecs-3075427",
       "family": "data-engineering",
       "work_mode": "Távmunka",
       "seniority": "senior",
-      "location": "Pest county, Debrecen"
+      "location": "Pest county, Pécs"
     },
     {
       "job_id": "3073558",
@@ -671,6 +651,46 @@
       "location": "Hajdú-Bihar county"
     },
     {
+      "job_id": "3065278",
+      "title": "AI Engineer (m/f/d)",
+      "company": "Deutsche Telekom TSI Hungary Kft.",
+      "url": "https://www.profession.hu/allas/ai-engineer-m-f-d-deutsche-telekom-tsi-hungary-kft-debrecen-3065278",
+      "family": "data-science-ml",
+      "work_mode": "",
+      "seniority": "3-5 years experience",
+      "location": "Pest county, Debrecen"
+    },
+    {
+      "job_id": "3065035",
+      "title": "Master Data Engineer (m/f/d)",
+      "company": "CWS International Kereskedelmi és Szolgáltató Kft.",
+      "url": "https://www.profession.hu/allas/master-data-engineer-m-f-d-cws-international-kereskedelmi-es-szolgaltato-kft-3065035",
+      "family": "data-engineering",
+      "work_mode": "Hibrid",
+      "seniority": "junior",
+      "location": "Országos"
+    },
+    {
+      "job_id": "3056489",
+      "title": "Medior Data Engineer",
+      "company": "Accenture Korlátolt Felelősségű Társaság",
+      "url": "https://www.profession.hu/allas/medior-data-engineer-accenture-korlatolt-felelossegu-tarsasag-3056489",
+      "family": "data-engineering",
+      "work_mode": "Hibrid",
+      "seniority": "1-3 years experience",
+      "location": "Pest county"
+    },
+    {
+      "job_id": "3056478",
+      "title": "Senior Data Engineer",
+      "company": "Accenture Korlátolt Felelősségű Társaság",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-accenture-korlatolt-felelossegu-tarsasag-3056478",
+      "family": "data-engineering",
+      "work_mode": "Hibrid",
+      "seniority": "senior",
+      "location": "Pest county"
+    },
+    {
       "job_id": "3064823",
       "title": "Azure Data Engineer",
       "company": "AutoWallis Nyrt",
@@ -762,13 +782,6 @@
     }
   ],
   "history": [
-    {
-      "completed_at": "2026-11-25T05:43:23.666737+00:00",
-      "status": "degraded",
-      "active_count": 138,
-      "new_count": 4,
-      "expired_count": 0
-    },
     {
       "completed_at": "2026-11-26T05:49:30.381237+00:00",
       "status": "degraded",
@@ -969,6 +982,13 @@
       "completed_at": "2026-12-24T05:44:33.801802+00:00",
       "status": "degraded",
       "active_count": 63,
+      "new_count": 2,
+      "expired_count": 0
+    },
+    {
+      "completed_at": "2026-12-25T05:48:44.795886+00:00",
+      "status": "degraded",
+      "active_count": 65,
       "new_count": 2,
       "expired_count": 0
     }
