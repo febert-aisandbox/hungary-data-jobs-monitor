@@ -1,9 +1,9 @@
 {
-  "report_date": "2026-12-25",
-  "updated_at": "2026-12-25 06:48 CET",
+  "report_date": "2026-12-26",
+  "updated_at": "2026-12-26 06:37 CET",
   "status": "degraded",
-  "active_total": 65,
-  "new_total": 2,
+  "active_total": 69,
+  "new_total": 4,
   "expired_total": 0,
   "completed_queries": 10,
   "expected_queries": 11,
@@ -11,16 +11,16 @@
     "business intelligence"
   ],
   "junior_total": 4,
-  "hybrid_remote_total": 41,
+  "hybrid_remote_total": 42,
   "role_families": {
-    "data-engineering": 44,
-    "data-science-ml": 16,
+    "data-engineering": 47,
+    "data-science-ml": 17,
     "analyst-bi": 5
   },
   "top_locations": [
     [
       "Pest county",
-      37
+      41
     ],
     [
       "Pest county, Budapest",
@@ -51,42 +51,42 @@
       1
     ],
     [
-      "Pest county, Pilisszentiván",
+      "Országos",
       1
     ],
     [
-      "Csongrád-Csanád county, Szeged",
+      "Pest county, Pilisszentiván",
       1
     ]
   ],
   "top_skills": [
     [
       "English",
-      61
+      64
     ],
     [
       "Python",
-      45
+      49
     ],
     [
       "SQL",
-      43
+      47
     ],
     [
       "Azure",
-      32
+      35
     ],
     [
       "AWS",
-      19
+      22
     ],
     [
       "Power BI",
-      16
+      17
     ],
     [
       "Spark",
-      12
+      14
     ],
     [
       "Machine learning",
@@ -102,7 +102,7 @@
     ],
     [
       "GCP",
-      2
+      3
     ],
     [
       "dbt",
@@ -111,21 +111,39 @@
   ],
   "new_jobs": [
     {
-      "job_id": "3077708",
-      "title": "Medior Data Engineer",
-      "company": "Accenture Korlátolt Felelősségű Társaság",
-      "url": "https://www.profession.hu/allas/medior-data-engineer-accenture-korlatolt-felelossegu-tarsasag-3077708",
+      "job_id": "3078018",
+      "title": "Senior AI Engineer with Databricks experience_Europe_Contractor",
+      "company": "Hiflylabs Zrt.",
+      "url": "https://www.profession.hu/allas/senior-ai-engineer-with-databricks-experience-europe-contractor-hiflylabs-zrt-3078018",
+      "family": "data-science-ml",
+      "work_mode": "",
+      "location": "Pest county"
+    },
+    {
+      "job_id": "3078079",
+      "title": "Senior Data Engineer",
+      "company": "NEXTENT Zrt.",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-nextent-zrt-3078079",
+      "family": "data-engineering",
+      "work_mode": "",
+      "location": "Pest county"
+    },
+    {
+      "job_id": "3078095",
+      "title": "Senior Data Engineer (Contract)",
+      "company": "Hiflylabs Zrt.",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-contract-hiflylabs-zrt-3078095",
       "family": "data-engineering",
       "work_mode": "Hibrid",
       "location": "Pest county"
     },
     {
-      "job_id": "3077699",
-      "title": "Senior Data Engineer",
-      "company": "Accenture Korlátolt Felelősségű Társaság",
-      "url": "https://www.profession.hu/allas/senior-data-engineer-accenture-korlatolt-felelossegu-tarsasag-3077699",
+      "job_id": "3078094",
+      "title": "Senior Databricks Data Engineer",
+      "company": "Hiflylabs Zrt.",
+      "url": "https://www.profession.hu/allas/senior-databricks-data-engineer-hiflylabs-zrt-3078094",
       "family": "data-engineering",
-      "work_mode": "Hibrid",
+      "work_mode": "",
       "location": "Pest county"
     }
   ],
@@ -209,16 +227,6 @@
       "work_mode": "",
       "seniority": "3-5 years experience",
       "location": "Pest county, Budapest"
-    },
-    {
-      "job_id": "3075294",
-      "title": "Data Engineer",
-      "company": "MSCI Kft.",
-      "url": "https://www.profession.hu/allas/data-engineer-msci-kft-3075294",
-      "family": "data-engineering",
-      "work_mode": "",
-      "seniority": "senior",
-      "location": "Pest county"
     },
     {
       "job_id": "3072056",
@@ -351,6 +359,16 @@
       "location": "Pest county, Budapest"
     },
     {
+      "job_id": "3065035",
+      "title": "Master Data Engineer (m/f/d)",
+      "company": "CWS International Kereskedelmi és Szolgáltató Kft.",
+      "url": "https://www.profession.hu/allas/master-data-engineer-m-f-d-cws-international-kereskedelmi-es-szolgaltato-kft-3065035",
+      "family": "data-engineering",
+      "work_mode": "Hibrid",
+      "seniority": "junior",
+      "location": "Országos"
+    },
+    {
       "job_id": "3077708",
       "title": "Medior Data Engineer",
       "company": "Accenture Korlátolt Felelősségű Társaság",
@@ -411,10 +429,10 @@
       "location": "Pest county, Törökbálint"
     },
     {
-      "job_id": "3057807",
+      "job_id": "3078018",
       "title": "Senior AI Engineer with Databricks experience_Europe_Contractor",
       "company": "Hiflylabs Zrt.",
-      "url": "https://www.profession.hu/allas/senior-ai-engineer-with-databricks-experience-europe-contractor-hiflylabs-zrt-3057807",
+      "url": "https://www.profession.hu/allas/senior-ai-engineer-with-databricks-experience-europe-contractor-hiflylabs-zrt-3078018",
       "family": "data-science-ml",
       "work_mode": "",
       "seniority": "senior",
@@ -511,10 +529,20 @@
       "location": "Pest county"
     },
     {
-      "job_id": "3057782",
+      "job_id": "3078079",
+      "title": "Senior Data Engineer",
+      "company": "NEXTENT Zrt.",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-nextent-zrt-3078079",
+      "family": "data-engineering",
+      "work_mode": "",
+      "seniority": "senior",
+      "location": "Pest county"
+    },
+    {
+      "job_id": "3078095",
       "title": "Senior Data Engineer (Contract)",
       "company": "Hiflylabs Zrt.",
-      "url": "https://www.profession.hu/allas/senior-data-engineer-contract-hiflylabs-zrt-3057782",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-contract-hiflylabs-zrt-3078095",
       "family": "data-engineering",
       "work_mode": "Hibrid",
       "seniority": "senior",
@@ -591,10 +619,10 @@
       "location": "Pest county"
     },
     {
-      "job_id": "3057806",
+      "job_id": "3078094",
       "title": "Senior Databricks Data Engineer",
       "company": "Hiflylabs Zrt.",
-      "url": "https://www.profession.hu/allas/senior-databricks-data-engineer-hiflylabs-zrt-3057806",
+      "url": "https://www.profession.hu/allas/senior-databricks-data-engineer-hiflylabs-zrt-3078094",
       "family": "data-engineering",
       "work_mode": "",
       "seniority": "senior",
@@ -651,6 +679,46 @@
       "location": "Hajdú-Bihar county"
     },
     {
+      "job_id": "3075294",
+      "title": "Data Engineer",
+      "company": "MSCI Kft.",
+      "url": "https://www.profession.hu/allas/data-engineer-msci-kft-3075294",
+      "family": "data-engineering",
+      "work_mode": "",
+      "seniority": "senior",
+      "location": "Pest county"
+    },
+    {
+      "job_id": "3057807",
+      "title": "Senior AI Engineer with Databricks experience_Europe_Contractor",
+      "company": "Hiflylabs Zrt.",
+      "url": "https://www.profession.hu/allas/senior-ai-engineer-with-databricks-experience-europe-contractor-hiflylabs-zrt-3057807",
+      "family": "data-science-ml",
+      "work_mode": "",
+      "seniority": "senior",
+      "location": "Pest county"
+    },
+    {
+      "job_id": "3057782",
+      "title": "Senior Data Engineer (Contract)",
+      "company": "Hiflylabs Zrt.",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-contract-hiflylabs-zrt-3057782",
+      "family": "data-engineering",
+      "work_mode": "Hibrid",
+      "seniority": "senior",
+      "location": "Pest county"
+    },
+    {
+      "job_id": "3057806",
+      "title": "Senior Databricks Data Engineer",
+      "company": "Hiflylabs Zrt.",
+      "url": "https://www.profession.hu/allas/senior-databricks-data-engineer-hiflylabs-zrt-3057806",
+      "family": "data-engineering",
+      "work_mode": "",
+      "seniority": "senior",
+      "location": "Pest county"
+    },
+    {
       "job_id": "3065278",
       "title": "AI Engineer (m/f/d)",
       "company": "Deutsche Telekom TSI Hungary Kft.",
@@ -659,16 +727,6 @@
       "work_mode": "",
       "seniority": "3-5 years experience",
       "location": "Pest county, Debrecen"
-    },
-    {
-      "job_id": "3065035",
-      "title": "Master Data Engineer (m/f/d)",
-      "company": "CWS International Kereskedelmi és Szolgáltató Kft.",
-      "url": "https://www.profession.hu/allas/master-data-engineer-m-f-d-cws-international-kereskedelmi-es-szolgaltato-kft-3065035",
-      "family": "data-engineering",
-      "work_mode": "Hibrid",
-      "seniority": "junior",
-      "location": "Országos"
     },
     {
       "job_id": "3056489",
@@ -782,13 +840,6 @@
     }
   ],
   "history": [
-    {
-      "completed_at": "2026-11-26T05:49:30.381237+00:00",
-      "status": "degraded",
-      "active_count": 140,
-      "new_count": 2,
-      "expired_count": 0
-    },
     {
       "completed_at": "2026-11-27T05:40:21.533730+00:00",
       "status": "degraded",
@@ -990,6 +1041,13 @@
       "status": "degraded",
       "active_count": 65,
       "new_count": 2,
+      "expired_count": 0
+    },
+    {
+      "completed_at": "2026-12-26T05:37:36.166172+00:00",
+      "status": "degraded",
+      "active_count": 69,
+      "new_count": 4,
       "expired_count": 0
     }
   ],
