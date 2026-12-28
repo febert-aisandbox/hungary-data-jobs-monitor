@@ -1,8 +1,8 @@
 {
-  "report_date": "2026-12-27",
-  "updated_at": "2026-12-27 06:41 CET",
+  "report_date": "2026-12-28",
+  "updated_at": "2026-12-28 06:45 CET",
   "status": "degraded",
-  "active_total": 71,
+  "active_total": 73,
   "new_total": 2,
   "expired_total": 0,
   "completed_queries": 10,
@@ -11,9 +11,9 @@
     "business intelligence"
   ],
   "junior_total": 5,
-  "hybrid_remote_total": 43,
+  "hybrid_remote_total": 44,
   "role_families": {
-    "data-engineering": 47,
+    "data-engineering": 49,
     "data-science-ml": 18,
     "analyst-bi": 6
   },
@@ -28,11 +28,11 @@
     ],
     [
       "Pest county, Debrecen",
-      5
+      6
     ],
     [
       "Pest county, Törökbálint",
-      4
+      5
     ],
     [
       "Pest county, Üllő",
@@ -62,27 +62,27 @@
   "top_skills": [
     [
       "English",
-      66
+      68
     ],
     [
       "Python",
-      49
+      51
     ],
     [
       "SQL",
-      46
+      47
     ],
     [
       "Azure",
-      35
+      36
     ],
     [
       "AWS",
-      22
+      23
     ],
     [
       "Power BI",
-      18
+      19
     ],
     [
       "Spark",
@@ -111,22 +111,22 @@
   ],
   "new_jobs": [
     {
-      "job_id": "3078181",
-      "title": "Machine Learning Internship",
-      "company": "Mozaik Kiadó Kft.",
-      "url": "https://www.profession.hu/allas/machine-learning-internship-mozaik-kiado-kft-szeged-3078181",
-      "family": "data-science-ml",
-      "work_mode": "",
-      "location": "Csongrád-Csanád county, Szeged"
+      "job_id": "3078258",
+      "title": "Senior Data Engineer",
+      "company": "Yettel Hungary Ltd.",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-yettel-hungary-ltd-torokbalint-3078258",
+      "family": "data-engineering",
+      "work_mode": "Hibrid",
+      "location": "Pest county, Törökbálint"
     },
     {
-      "job_id": "3078135",
-      "title": "Senior Data Analyst (Evening Shift)",
-      "company": "Cushman & Wakefield Kft.",
-      "url": "https://www.profession.hu/allas/senior-data-analyst-evening-shift-cushman-wakefield-kft-3078135",
-      "family": "analyst-bi",
-      "work_mode": "Hibrid",
-      "location": "Pest county"
+      "job_id": "3078276",
+      "title": "Senior Data Engineer (m/f/d) Power Platform",
+      "company": "Deutsche Telekom TSI Hungary Kft.",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-m-f-d-power-platform-deutsche-telekom-tsi-hungary-kft-debrecen-3078276",
+      "family": "data-engineering",
+      "work_mode": "",
+      "location": "Pest county, Debrecen"
     }
   ],
   "active_jobs": [
@@ -209,6 +209,16 @@
       "work_mode": "",
       "seniority": "3-5 years experience",
       "location": "Pest county, Budapest"
+    },
+    {
+      "job_id": "3075294",
+      "title": "Data Engineer",
+      "company": "MSCI Kft.",
+      "url": "https://www.profession.hu/allas/data-engineer-msci-kft-3075294",
+      "family": "data-engineering",
+      "work_mode": "",
+      "seniority": "senior",
+      "location": "Pest county"
     },
     {
       "job_id": "3072056",
@@ -451,16 +461,6 @@
       "location": "Pest county"
     },
     {
-      "job_id": "3059529",
-      "title": "Senior Data Engineer",
-      "company": "Yettel Hungary Ltd.",
-      "url": "https://www.profession.hu/allas/senior-data-engineer-yettel-hungary-ltd-torokbalint-3059529",
-      "family": "data-engineering",
-      "work_mode": "Hibrid",
-      "seniority": "senior",
-      "location": "Pest county, Törökbálint"
-    },
-    {
       "job_id": "3068231",
       "title": "Senior Data Engineer",
       "company": "Lufthansa Systems Hungária Kft.",
@@ -531,6 +531,16 @@
       "location": "Pest county"
     },
     {
+      "job_id": "3078258",
+      "title": "Senior Data Engineer",
+      "company": "Yettel Hungary Ltd.",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-yettel-hungary-ltd-torokbalint-3078258",
+      "family": "data-engineering",
+      "work_mode": "Hibrid",
+      "seniority": "senior",
+      "location": "Pest county, Törökbálint"
+    },
+    {
       "job_id": "3078095",
       "title": "Senior Data Engineer (Contract)",
       "company": "Hiflylabs Zrt.",
@@ -557,6 +567,16 @@
       "url": "https://www.profession.hu/allas/senior-data-engineer-m-f-d-german-speaking-deutsche-telekom-tsi-hungary-kft-debrecen-3075427",
       "family": "data-engineering",
       "work_mode": "Távmunka",
+      "seniority": "senior",
+      "location": "Pest county, Debrecen"
+    },
+    {
+      "job_id": "3078276",
+      "title": "Senior Data Engineer (m/f/d) Power Platform",
+      "company": "Deutsche Telekom TSI Hungary Kft.",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-m-f-d-power-platform-deutsche-telekom-tsi-hungary-kft-debrecen-3078276",
+      "family": "data-engineering",
+      "work_mode": "",
       "seniority": "senior",
       "location": "Pest county, Debrecen"
     },
@@ -671,22 +691,22 @@
       "location": "Hajdú-Bihar county"
     },
     {
+      "job_id": "3059529",
+      "title": "Senior Data Engineer",
+      "company": "Yettel Hungary Ltd.",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-yettel-hungary-ltd-torokbalint-3059529",
+      "family": "data-engineering",
+      "work_mode": "Hibrid",
+      "seniority": "senior",
+      "location": "Pest county, Törökbálint"
+    },
+    {
       "job_id": "3058771",
       "title": "Senior Data Analyst (Evening Shift)",
       "company": "Cushman & Wakefield Kft.",
       "url": "https://www.profession.hu/allas/senior-data-analyst-evening-shift-cushman-wakefield-kft-3058771",
       "family": "analyst-bi",
       "work_mode": "Hibrid",
-      "seniority": "senior",
-      "location": "Pest county"
-    },
-    {
-      "job_id": "3075294",
-      "title": "Data Engineer",
-      "company": "MSCI Kft.",
-      "url": "https://www.profession.hu/allas/data-engineer-msci-kft-3075294",
-      "family": "data-engineering",
-      "work_mode": "",
       "seniority": "senior",
       "location": "Pest county"
     },
@@ -842,13 +862,6 @@
     }
   ],
   "history": [
-    {
-      "completed_at": "2026-11-28T05:46:37.384422+00:00",
-      "status": "degraded",
-      "active_count": 141,
-      "new_count": 0,
-      "expired_count": 0
-    },
     {
       "completed_at": "2026-11-29T05:37:43.641274+00:00",
       "status": "degraded",
@@ -1049,6 +1062,13 @@
       "completed_at": "2026-12-27T05:41:53.056228+00:00",
       "status": "degraded",
       "active_count": 71,
+      "new_count": 2,
+      "expired_count": 0
+    },
+    {
+      "completed_at": "2026-12-28T05:45:48.489766+00:00",
+      "status": "degraded",
+      "active_count": 73,
       "new_count": 2,
       "expired_count": 0
     }

@@ -1,12 +1,12 @@
-**Hungary data jobs — 2026-12-27**
+**Hungary data jobs — 2026-12-28**
 ⚠️ Partial coverage: **10/11 searches** completed; no expirations were recorded.
-Observed: **71** · New: **2** · No longer observed: **0**
-Junior/internship: **5** · Hybrid/remote: **43**
-Role mix: data\-engineering: 47, data\-science\-ml: 18, analyst\-bi: 6
+Observed: **73** · New: **2** · No longer observed: **0**
+Junior/internship: **5** · Hybrid/remote: **44**
+Role mix: data\-engineering: 49, data\-science\-ml: 18, analyst\-bi: 6
 
 **Noteworthy new listings**
-- [Machine Learning Internship](https://www.profession.hu/allas/machine-learning-internship-mozaik-kiado-kft-szeged-3078181) — Mozaik Kiadó Kft\. \(Csongrád\-Csanád county, Szeged\)
-- [Senior Data Analyst \(Evening Shift\)](https://www.profession.hu/allas/senior-data-analyst-evening-shift-cushman-wakefield-kft-3078135) — Cushman & Wakefield Kft\. \(Pest county\)
+- [Senior Data Engineer](https://www.profession.hu/allas/senior-data-engineer-yettel-hungary-ltd-torokbalint-3078258) — Yettel Hungary Ltd\. \(Pest county, Törökbálint\)
+- [Senior Data Engineer \(m/f/d\) Power Platform](https://www.profession.hu/allas/senior-data-engineer-m-f-d-power-platform-deutsche-telekom-tsi-hungary-kft-debrecen-3078276) — Deutsche Telekom TSI Hungary Kft\. \(Pest county, Debrecen\)
 
 [Full market dashboard](https://febert-aisandbox.github.io/hungary-data-jobs-monitor/)
 _Counts are advertisements, deduplicated by Profession.hu ID; they are not hires._
