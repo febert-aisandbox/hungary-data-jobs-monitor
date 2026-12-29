@@ -1,9 +1,9 @@
 {
-  "report_date": "2026-12-28",
-  "updated_at": "2026-12-28 06:45 CET",
+  "report_date": "2026-12-29",
+  "updated_at": "2026-12-29 06:34 CET",
   "status": "degraded",
   "active_total": 73,
-  "new_total": 2,
+  "new_total": 0,
   "expired_total": 0,
   "completed_queries": 10,
   "expected_queries": 11,
@@ -27,12 +27,12 @@
       7
     ],
     [
-      "Pest county, Debrecen",
-      6
-    ],
-    [
       "Pest county, Törökbálint",
       5
+    ],
+    [
+      "Pest county, Szeged",
+      4
     ],
     [
       "Pest county, Üllő",
@@ -51,11 +51,11 @@
       2
     ],
     [
-      "Hajdú-Bihar county, Debrecen",
+      "Pest county, Pécs",
       1
     ],
     [
-      "Országos",
+      "Hajdú-Bihar county, Debrecen",
       1
     ]
   ],
@@ -109,36 +109,17 @@
       1
     ]
   ],
-  "new_jobs": [
-    {
-      "job_id": "3078258",
-      "title": "Senior Data Engineer",
-      "company": "Yettel Hungary Ltd.",
-      "url": "https://www.profession.hu/allas/senior-data-engineer-yettel-hungary-ltd-torokbalint-3078258",
-      "family": "data-engineering",
-      "work_mode": "Hibrid",
-      "location": "Pest county, Törökbálint"
-    },
-    {
-      "job_id": "3078276",
-      "title": "Senior Data Engineer (m/f/d) Power Platform",
-      "company": "Deutsche Telekom TSI Hungary Kft.",
-      "url": "https://www.profession.hu/allas/senior-data-engineer-m-f-d-power-platform-deutsche-telekom-tsi-hungary-kft-debrecen-3078276",
-      "family": "data-engineering",
-      "work_mode": "",
-      "location": "Pest county, Debrecen"
-    }
-  ],
+  "new_jobs": [],
   "active_jobs": [
     {
       "job_id": "3064357",
       "title": "AI Engineer (AWS)",
       "company": "Adesso business consulting Kft.",
-      "url": "https://www.profession.hu/allas/ai-engineer-aws-adesso-business-consulting-kft-debrecen-3064357",
+      "url": "https://www.profession.hu/allas/ai-engineer-aws-adesso-business-consulting-kft-pecs-3064357",
       "family": "data-science-ml",
       "work_mode": "Hibrid",
       "seniority": "3-5 years experience",
-      "location": "Pest county, Debrecen"
+      "location": "Pest county, Pécs"
     },
     {
       "job_id": "3072680",
@@ -234,11 +215,11 @@
       "job_id": "3075441",
       "title": "Data Engineer (m/f/d) (Multiple Seniorities)",
       "company": "Deutsche Telekom TSI Hungary Kft.",
-      "url": "https://www.profession.hu/allas/data-engineer-m-f-d-multiple-seniorities-deutsche-telekom-tsi-hungary-kft-debrecen-3075441",
+      "url": "https://www.profession.hu/allas/data-engineer-m-f-d-multiple-seniorities-deutsche-telekom-tsi-hungary-kft-szeged-3075441",
       "family": "data-engineering",
       "work_mode": "",
       "seniority": "senior",
-      "location": "Pest county, Debrecen"
+      "location": "Pest county, Szeged"
     },
     {
       "job_id": "3075314",
@@ -314,11 +295,11 @@
       "job_id": "3075399",
       "title": "Expert Developer – Data Analytics & Data Engineering",
       "company": "Deutsche Telekom TSI Hungary Kft.",
-      "url": "https://www.profession.hu/allas/expert-developer-data-analytics-data-engineering-deutsche-telekom-tsi-hungary-kft-debrecen-3075399",
+      "url": "https://www.profession.hu/allas/expert-developer-data-analytics-data-engineering-deutsche-telekom-tsi-hungary-kft-szeged-3075399",
       "family": "data-engineering",
       "work_mode": "Hibrid",
       "seniority": "5-10 years experience",
-      "location": "Pest county, Debrecen"
+      "location": "Pest county, Szeged"
     },
     {
       "job_id": "3072840",
@@ -564,21 +545,21 @@
       "job_id": "3075427",
       "title": "Senior Data Engineer (m/f/d) German Speaking",
       "company": "Deutsche Telekom TSI Hungary Kft.",
-      "url": "https://www.profession.hu/allas/senior-data-engineer-m-f-d-german-speaking-deutsche-telekom-tsi-hungary-kft-debrecen-3075427",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-m-f-d-german-speaking-deutsche-telekom-tsi-hungary-kft-szeged-3075427",
       "family": "data-engineering",
       "work_mode": "Távmunka",
       "seniority": "senior",
-      "location": "Pest county, Debrecen"
+      "location": "Pest county, Szeged"
     },
     {
       "job_id": "3078276",
       "title": "Senior Data Engineer (m/f/d) Power Platform",
       "company": "Deutsche Telekom TSI Hungary Kft.",
-      "url": "https://www.profession.hu/allas/senior-data-engineer-m-f-d-power-platform-deutsche-telekom-tsi-hungary-kft-debrecen-3078276",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-m-f-d-power-platform-deutsche-telekom-tsi-hungary-kft-szeged-3078276",
       "family": "data-engineering",
       "work_mode": "",
       "seniority": "senior",
-      "location": "Pest county, Debrecen"
+      "location": "Pest county, Szeged"
     },
     {
       "job_id": "3073558",
@@ -863,13 +844,6 @@
   ],
   "history": [
     {
-      "completed_at": "2026-11-29T05:37:43.641274+00:00",
-      "status": "degraded",
-      "active_count": 142,
-      "new_count": 1,
-      "expired_count": 0
-    },
-    {
       "completed_at": "2026-11-30T05:43:34.426493+00:00",
       "status": "degraded",
       "active_count": 143,
@@ -1070,6 +1044,13 @@
       "status": "degraded",
       "active_count": 73,
       "new_count": 2,
+      "expired_count": 0
+    },
+    {
+      "completed_at": "2026-12-29T05:34:41.569654+00:00",
+      "status": "degraded",
+      "active_count": 73,
+      "new_count": 0,
       "expired_count": 0
     }
   ],
