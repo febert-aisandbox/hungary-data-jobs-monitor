@@ -1,8 +1,13 @@
-**Hungary data jobs — 2026-12-29**
+**Hungary data jobs — 2026-12-30**
 ⚠️ Partial coverage: **10/11 searches** completed; no expirations were recorded.
-Observed: **73** · New: **0** · No longer observed: **0**
+Observed: **76** · New: **3** · No longer observed: **0**
 Junior/internship: **5** · Hybrid/remote: **44**
-Role mix: data\-engineering: 49, data\-science\-ml: 18, analyst\-bi: 6
+Role mix: data\-engineering: 52, data\-science\-ml: 18, analyst\-bi: 6
+
+**Noteworthy new listings**
+- [Senior Data Engineer](https://www.profession.hu/allas/senior-data-engineer-supercharge-kft-3079314) — Supercharge Kft\. \(Pest county\)
+- [Senior Data Engineer \[Freelance/Contract\] \- Dagster/GCP](https://www.profession.hu/allas/senior-data-engineer-freelance-contract-dagster-gcp-supercharge-kft-3079313) — Supercharge Kft\. \(Pest county\)
+- [Senior Data Engineer \[Freelance/Contract\] \- Databricks](https://www.profession.hu/allas/senior-data-engineer-freelance-contract-databricks-supercharge-kft-3079278) — Supercharge Kft\. \(Pest county\)
 
 [Full market dashboard](https://febert-aisandbox.github.io/hungary-data-jobs-monitor/)
 _Counts are advertisements, deduplicated by Profession.hu ID; they are not hires._
