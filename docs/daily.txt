@@ -1,8 +1,13 @@
-**Hungary data jobs — 2026-12-31**
+**Hungary data jobs — 2027-01-01**
 ⚠️ Partial coverage: **10/11 searches** completed; no expirations were recorded.
-Observed: **76** · New: **0** · No longer observed: **0**
-Junior/internship: **5** · Hybrid/remote: **44**
-Role mix: data\-engineering: 52, data\-science\-ml: 18, analyst\-bi: 6
+Observed: **79** · New: **3** · No longer observed: **0**
+Junior/internship: **5** · Hybrid/remote: **45**
+Role mix: data\-engineering: 53, data\-science\-ml: 19, analyst\-bi: 7
+
+**Noteworthy new listings**
+- [Business Intelligence Analyst](https://www.profession.hu/allas/business-intelligence-analyst-vat-vakuumventile-ag-3080245) — VAT Vakuumventile AG \(Külföld\)
+- [Development Engineer \- Machine Learning](https://www.profession.hu/allas/development-engineer-machine-learning-vat-vakuumventile-ag-3080259) — VAT Vakuumventile AG \(Külföld\)
+- [iREMS Data Engineer](https://www.profession.hu/allas/irems-data-engineer-irems-hungary-kft-3080050) — iREMS Hungary Kft\. \(Pest county\)
 
 [Full market dashboard](https://febert-aisandbox.github.io/hungary-data-jobs-monitor/)
 _Counts are advertisements, deduplicated by Profession.hu ID; they are not hires._
