@@ -1,9 +1,9 @@
 {
-  "report_date": "2027-01-01",
-  "updated_at": "2027-01-01 06:46 CET",
+  "report_date": "2027-01-02",
+  "updated_at": "2027-01-02 06:35 CET",
   "status": "degraded",
   "active_total": 79,
-  "new_total": 3,
+  "new_total": 0,
   "expired_total": 0,
   "completed_queries": 10,
   "expected_queries": 11,
@@ -27,12 +27,16 @@
       7
     ],
     [
-      "Pest county, Debrecen",
-      6
-    ],
-    [
       "Pest county, Törökbálint",
       5
+    ],
+    [
+      "Pest county, Debrecen",
+      3
+    ],
+    [
+      "Pest county, Szeged",
+      3
     ],
     [
       "Pest county, Üllő",
@@ -53,10 +57,6 @@
     [
       "Pest county, Budaörs",
       2
-    ],
-    [
-      "Hajdú-Bihar county, Debrecen",
-      1
     ]
   ],
   "top_skills": [
@@ -109,35 +109,7 @@
       2
     ]
   ],
-  "new_jobs": [
-    {
-      "job_id": "3080245",
-      "title": "Business Intelligence Analyst",
-      "company": "VAT Vakuumventile AG",
-      "url": "https://www.profession.hu/allas/business-intelligence-analyst-vat-vakuumventile-ag-3080245",
-      "family": "analyst-bi",
-      "work_mode": "",
-      "location": "Külföld"
-    },
-    {
-      "job_id": "3080259",
-      "title": "Development Engineer - Machine Learning",
-      "company": "VAT Vakuumventile AG",
-      "url": "https://www.profession.hu/allas/development-engineer-machine-learning-vat-vakuumventile-ag-3080259",
-      "family": "data-science-ml",
-      "work_mode": "",
-      "location": "Külföld"
-    },
-    {
-      "job_id": "3080050",
-      "title": "iREMS Data Engineer",
-      "company": "iREMS Hungary Kft.",
-      "url": "https://www.profession.hu/allas/irems-data-engineer-irems-hungary-kft-3080050",
-      "family": "data-engineering",
-      "work_mode": "Távmunka",
-      "location": "Pest county"
-    }
-  ],
+  "new_jobs": [],
   "active_jobs": [
     {
       "job_id": "3064357",
@@ -253,11 +225,11 @@
       "job_id": "3075441",
       "title": "Data Engineer (m/f/d) (Multiple Seniorities)",
       "company": "Deutsche Telekom TSI Hungary Kft.",
-      "url": "https://www.profession.hu/allas/data-engineer-m-f-d-multiple-seniorities-deutsche-telekom-tsi-hungary-kft-debrecen-3075441",
+      "url": "https://www.profession.hu/allas/data-engineer-m-f-d-multiple-seniorities-deutsche-telekom-tsi-hungary-kft-szeged-3075441",
       "family": "data-engineering",
       "work_mode": "",
       "seniority": "senior",
-      "location": "Pest county, Debrecen"
+      "location": "Pest county, Szeged"
     },
     {
       "job_id": "3075314",
@@ -333,11 +305,11 @@
       "job_id": "3075399",
       "title": "Expert Developer – Data Analytics & Data Engineering",
       "company": "Deutsche Telekom TSI Hungary Kft.",
-      "url": "https://www.profession.hu/allas/expert-developer-data-analytics-data-engineering-deutsche-telekom-tsi-hungary-kft-debrecen-3075399",
+      "url": "https://www.profession.hu/allas/expert-developer-data-analytics-data-engineering-deutsche-telekom-tsi-hungary-kft-szeged-3075399",
       "family": "data-engineering",
       "work_mode": "Hibrid",
       "seniority": "5-10 years experience",
-      "location": "Pest county, Debrecen"
+      "location": "Pest county, Szeged"
     },
     {
       "job_id": "3072840",
@@ -583,11 +555,11 @@
       "job_id": "3078276",
       "title": "Senior Data Engineer (m/f/d) Power Platform",
       "company": "Deutsche Telekom TSI Hungary Kft.",
-      "url": "https://www.profession.hu/allas/senior-data-engineer-m-f-d-power-platform-deutsche-telekom-tsi-hungary-kft-debrecen-3078276",
+      "url": "https://www.profession.hu/allas/senior-data-engineer-m-f-d-power-platform-deutsche-telekom-tsi-hungary-kft-szeged-3078276",
       "family": "data-engineering",
       "work_mode": "",
       "seniority": "senior",
-      "location": "Pest county, Debrecen"
+      "location": "Pest county, Szeged"
     },
     {
       "job_id": "3073558",
@@ -932,13 +904,6 @@
   ],
   "history": [
     {
-      "completed_at": "2026-12-03T05:47:36.686282+00:00",
-      "status": "success",
-      "active_count": 63,
-      "new_count": 4,
-      "expired_count": 82
-    },
-    {
       "completed_at": "2026-12-04T05:38:37.992524+00:00",
       "status": "success",
       "active_count": 68,
@@ -1139,6 +1104,13 @@
       "status": "degraded",
       "active_count": 79,
       "new_count": 3,
+      "expired_count": 0
+    },
+    {
+      "completed_at": "2027-01-02T05:35:20.090107+00:00",
+      "status": "degraded",
+      "active_count": 79,
+      "new_count": 0,
       "expired_count": 0
     }
   ],
